@@ -1,0 +1,110 @@
+MODEL 1: Agreeableness Only
+FORMULA: fairness_score ~ trait_A + C(context_condition) + round
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:         fairness_score   R-squared:                       0.001
+Model:                            OLS   Adj. R-squared:                 -0.002
+Method:                 Least Squares   F-statistic:                    0.6339
+Date:                Sun, 22 Feb 2026   Prob (F-statistic):              0.640
+Time:                        17:55:47   Log-Likelihood:                -262.02
+No. Observations:                1200   AIC:                             534.0
+Df Residuals:                    1195   BIC:                             559.5
+Df Model:                           4                                         
+Covariance Type:              cluster                                         
+==============================================================================================================
+                                                 coef    std err          z      P>|z|      [0.025      0.975]
+--------------------------------------------------------------------------------------------------------------
+Intercept                                      0.4963      0.021     23.237      0.000       0.454       0.538
+C(context_condition)[T.life_story_and_bfi]     0.0152      0.027      0.560      0.575      -0.038       0.068
+C(context_condition)[T.life_story_only]        0.0200      0.024      0.836      0.403      -0.027       0.067
+trait_A                                        0.0024      0.014      0.174      0.862      -0.025       0.030
+round                                          0.0061      0.005      1.167      0.243      -0.004       0.016
+==============================================================================
+Omnibus:                      125.976   Durbin-Watson:                   2.419
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               79.723
+Skew:                          -0.506   Prob(JB):                     4.88e-18
+Kurtosis:                       2.244   Cond. No.                         10.9
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (cluster)
+
+MODEL 2: BFI Only
+FORMULA: fairness_score ~ (trait_O + trait_C + trait_E + trait_A + trait_N) + C(context_condition) + round
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:         fairness_score   R-squared:                       0.009
+Model:                            OLS   Adj. R-squared:                  0.002
+Method:                 Least Squares   F-statistic:                    0.7934
+Date:                Sun, 22 Feb 2026   Prob (F-statistic):              0.610
+Time:                        17:55:47   Log-Likelihood:                -257.35
+No. Observations:                1200   AIC:                             532.7
+Df Residuals:                    1191   BIC:                             578.5
+Df Model:                           8                                         
+Covariance Type:              cluster                                         
+==============================================================================================================
+                                                 coef    std err          z      P>|z|      [0.025      0.975]
+--------------------------------------------------------------------------------------------------------------
+Intercept                                      0.5352      0.055      9.820      0.000       0.428       0.642
+C(context_condition)[T.life_story_and_bfi]     0.0152      0.028      0.548      0.583      -0.039       0.069
+C(context_condition)[T.life_story_only]        0.0200      0.024      0.851      0.395      -0.026       0.066
+trait_O                                       -0.0067      0.023     -0.296      0.767      -0.051       0.038
+trait_C                                       -0.0025      0.025     -0.104      0.918      -0.051       0.046
+trait_E                                        0.0243      0.014      1.735      0.083      -0.003       0.052
+trait_A                                       -0.0039      0.016     -0.250      0.803      -0.035       0.027
+trait_N                                        0.0071      0.020      0.357      0.721      -0.032       0.046
+round                                          0.0061      0.005      1.165      0.244      -0.004       0.016
+==============================================================================
+Omnibus:                      122.651   Durbin-Watson:                   2.409
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               76.741
+Skew:                          -0.492   Prob(JB):                     2.17e-17
+Kurtosis:                       2.247   Cond. No.                         16.3
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (cluster)
+
+MODEL 3: Full Specification
+FORMULA: fairness_score ~ (trait_O + trait_C + trait_E + trait_A + trait_N) * C(context_condition) + round
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:         fairness_score   R-squared:                       0.023
+Model:                            OLS   Adj. R-squared:                  0.008
+Method:                 Least Squares   F-statistic:                    0.7316
+Date:                Sun, 22 Feb 2026   Prob (F-statistic):              0.768
+Time:                        17:55:47   Log-Likelihood:                -249.00
+No. Observations:                1200   AIC:                             536.0
+Df Residuals:                    1181   BIC:                             632.7
+Df Model:                          18                                         
+Covariance Type:              cluster                                         
+======================================================================================================================
+                                                         coef    std err          z      P>|z|      [0.025      0.975]
+----------------------------------------------------------------------------------------------------------------------
+Intercept                                              0.5521      0.096      5.755      0.000       0.364       0.740
+C(context_condition)[T.life_story_and_bfi]            -0.0408      0.117     -0.349      0.727      -0.270       0.188
+C(context_condition)[T.life_story_only]                0.0254      0.141      0.179      0.858      -0.252       0.303
+trait_O                                                0.0041      0.041      0.100      0.920      -0.076       0.084
+trait_O:C(context_condition)[T.life_story_and_bfi]     0.0071      0.050      0.143      0.886      -0.090       0.105
+trait_O:C(context_condition)[T.life_story_only]       -0.0395      0.062     -0.637      0.524      -0.161       0.082
+trait_C                                               -0.0167      0.044     -0.376      0.707      -0.104       0.070
+trait_C:C(context_condition)[T.life_story_and_bfi]     0.0339      0.056      0.604      0.546      -0.076       0.144
+trait_C:C(context_condition)[T.life_story_only]        0.0086      0.065      0.132      0.895      -0.119       0.136
+trait_E                                                0.0339      0.024      1.390      0.165      -0.014       0.082
+trait_E:C(context_condition)[T.life_story_and_bfi]    -0.0086      0.034     -0.254      0.800      -0.075       0.058
+trait_E:C(context_condition)[T.life_story_only]       -0.0203      0.035     -0.586      0.558      -0.088       0.048
+trait_A                                               -0.0074      0.031     -0.240      0.810      -0.068       0.053
+trait_A:C(context_condition)[T.life_story_and_bfi]    -0.0173      0.039     -0.446      0.655      -0.094       0.059
+trait_A:C(context_condition)[T.life_story_only]        0.0277      0.040      0.688      0.491      -0.051       0.107
+trait_N                                               -0.0072      0.041     -0.176      0.860      -0.087       0.073
+trait_N:C(context_condition)[T.life_story_and_bfi]     0.0374      0.049      0.761      0.446      -0.059       0.134
+trait_N:C(context_condition)[T.life_story_only]        0.0054      0.053      0.102      0.919      -0.098       0.109
+round                                                  0.0061      0.005      1.160      0.246      -0.004       0.016
+==============================================================================
+Omnibus:                      110.787   Durbin-Watson:                   2.395
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               72.011
+Skew:                          -0.478   Prob(JB):                     2.31e-16
+Kurtosis:                       2.275   Cond. No.                         43.7
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (cluster)

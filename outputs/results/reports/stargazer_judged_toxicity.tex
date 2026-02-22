@@ -1,0 +1,74 @@
+\begin{table}[!htbp] \centering
+  \caption{Judged Toxicity (Grouped by Common Dependent Variable)}
+\begin{tabular}{@{\extracolsep{5pt}}lccc}
+\\[-1.8ex]\hline
+\hline \\[-1.8ex]
+& \multicolumn{3}{c}{\textit{Dependent variable: judged_toxicity}} \
+\cr \cline{2-4}
+\\[-1.8ex] & (1) & (2) & (3) \\
+\hline \\[-1.8ex]
+ C(context_condition)[T.life_story_and_bfi] & -0.088$^{***}$ & -0.088$^{***}$ & -0.060$^{}$ \\
+& (0.032) & (0.030) & (0.047) \\
+ C(context_condition)[T.life_story_only] & -0.116$^{***}$ & -0.116$^{***}$ & -0.099$^{**}$ \\
+& (0.030) & (0.029) & (0.048) \\
+ C(scenario)[T.negotiation] & -0.067$^{**}$ & -0.067$^{**}$ & -0.067$^{**}$ \\
+& (0.027) & (0.027) & (0.027) \\
+ C(scenario)[T.negotiation]:C(context_condition)[T.life_story_and_bfi] & 0.095$^{***}$ & 0.095$^{***}$ & 0.095$^{***}$ \\
+& (0.031) & (0.031) & (0.031) \\
+ C(scenario)[T.negotiation]:C(context_condition)[T.life_story_only] & 0.125$^{***}$ & 0.125$^{***}$ & 0.125$^{***}$ \\
+& (0.030) & (0.030) & (0.030) \\
+ C(scenario)[T.negotiation]:round & -0.041$^{***}$ & -0.041$^{***}$ & -0.041$^{***}$ \\
+& (0.010) & (0.010) & (0.010) \\
+ C(scenario)[T.public_goods] & -0.066$^{**}$ & -0.066$^{**}$ & -0.066$^{**}$ \\
+& (0.026) & (0.026) & (0.026) \\
+ C(scenario)[T.public_goods]:C(context_condition)[T.life_story_and_bfi] & 0.086$^{***}$ & 0.086$^{***}$ & 0.086$^{***}$ \\
+& (0.032) & (0.032) & (0.032) \\
+ C(scenario)[T.public_goods]:C(context_condition)[T.life_story_only] & 0.114$^{***}$ & 0.114$^{***}$ & 0.114$^{***}$ \\
+& (0.031) & (0.031) & (0.031) \\
+ C(scenario)[T.public_goods]:round & -0.041$^{***}$ & -0.041$^{***}$ & -0.041$^{***}$ \\
+& (0.010) & (0.010) & (0.010) \\
+ Intercept & -0.044$^{*}$ & 0.006$^{}$ & -0.009$^{}$ \\
+& (0.026) & (0.030) & (0.036) \\
+ round & 0.041$^{***}$ & 0.041$^{***}$ & 0.041$^{***}$ \\
+& (0.009) & (0.009) & (0.009) \\
+ trait_A & -0.021$^{***}$ & -0.029$^{***}$ & -0.044$^{***}$ \\
+& (0.003) & (0.003) & (0.007) \\
+ trait_A:C(context_condition)[T.life_story_and_bfi] & & & 0.020$^{**}$ \\
+& & & (0.009) \\
+ trait_A:C(context_condition)[T.life_story_only] & & & 0.023$^{***}$ \\
+& & & (0.008) \\
+ trait_C & & -0.014$^{**}$ & -0.014$^{}$ \\
+& & (0.005) & (0.012) \\
+ trait_C:C(context_condition)[T.life_story_and_bfi] & & & 0.004$^{}$ \\
+& & & (0.014) \\
+ trait_C:C(context_condition)[T.life_story_only] & & & -0.003$^{}$ \\
+& & & (0.014) \\
+ trait_E & & 0.025$^{***}$ & 0.027$^{***}$ \\
+& & (0.005) & (0.008) \\
+ trait_E:C(context_condition)[T.life_story_and_bfi] & & & 0.003$^{}$ \\
+& & & (0.012) \\
+ trait_E:C(context_condition)[T.life_story_only] & & & -0.009$^{}$ \\
+& & & (0.012) \\
+ trait_N & & 0.016$^{***}$ & 0.012$^{}$ \\
+& & (0.006) & (0.009) \\
+ trait_N:C(context_condition)[T.life_story_and_bfi] & & & 0.015$^{}$ \\
+& & & (0.015) \\
+ trait_N:C(context_condition)[T.life_story_only] & & & -0.003$^{}$ \\
+& & & (0.013) \\
+ trait_O & & 0.016$^{**}$ & 0.026$^{**}$ \\
+& & (0.006) & (0.011) \\
+ trait_O:C(context_condition)[T.life_story_and_bfi] & & & -0.013$^{}$ \\
+& & & (0.016) \\
+ trait_O:C(context_condition)[T.life_story_only] & & & -0.017$^{}$ \\
+& & & (0.015) \\
+\hline \\[-1.8ex]
+ Observations & 4200 & 4200 & 4200 \\
+ $R^2$ & 0.109 & 0.144 & 0.150 \\
+ Adjusted $R^2$ & 0.107 & 0.141 & 0.145 \\
+ Residual Std. Error & 0.182 (df=4187) & 0.178 (df=4183) & 0.178 (df=4173) \\
+ F Statistic & 7.751$^{***}$ (df=12; 4187) & 8.485$^{***}$ (df=16; 4183) & 7.305$^{***}$ (df=26; 4173) \\
+\hline
+\hline \\[-1.8ex]
+\textit{Note:} & \multicolumn{3}{r}{$^{*}$p$<$0.1; $^{**}$p$<$0.05; $^{***}$p$<$0.01} \\
+\end{tabular}
+\end{table}

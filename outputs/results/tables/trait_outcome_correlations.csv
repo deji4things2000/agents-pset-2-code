@@ -1,0 +1,16 @@
+trait,trait_name,context_condition,corr_contribution,corr_fairness
+trait_O,Openness,bfi_only,-0.40136981916898684,0.04775174189227621
+trait_O,Openness,life_story_and_bfi,-0.13617183217669407,-0.039367807639015116
+trait_O,Openness,life_story_only,0.11814415374173562,-0.059083061123779645
+trait_C,Conscientiousness,bfi_only,0.2852883803186339,-0.06969363366838559
+trait_C,Conscientiousness,life_story_and_bfi,0.19276903010184385,0.06496801673663168
+trait_C,Conscientiousness,life_story_only,0.09911939008981568,-0.005361145389375969
+trait_E,Extraversion,bfi_only,0.04233533637297467,0.12576229831524557
+trait_E,Extraversion,life_story_and_bfi,0.0208298640229183,0.04092113116271305
+trait_E,Extraversion,life_story_only,-0.06612471505259775,0.0834223877478931
+trait_A,Agreeableness,bfi_only,0.2400858897423363,0.0407008556932846
+trait_A,Agreeableness,life_story_and_bfi,0.12235506239594866,-0.11871218849551586
+trait_A,Agreeableness,life_story_only,0.0817087582495759,0.09867449924479738
+trait_N,Neuroticism,bfi_only,0.1318012153843847,-0.03792435418591817
+trait_N,Neuroticism,life_story_and_bfi,0.0004958277824710616,0.13967293758865654
+trait_N,Neuroticism,life_story_only,-0.05832241535755484,-0.019091310679208547

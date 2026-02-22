@@ -1,0 +1,2366 @@
+[2026-02-22 15:50:57,476][root][INFO] - [15:50:57] Loading simulation artifacts
+[2026-02-22 15:50:57,743][root][INFO] - [15:50:57] Building analysis dataframes
+[2026-02-22 15:50:57,847][root][INFO] - [15:50:57]   - Computing text embeddings for Semantic Clustering and Consensus
+[2026-02-22 15:50:59,427][sentence_transformers.SentenceTransformer][INFO] - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+[2026-02-22 15:51:10,832][sentence_transformers.SentenceTransformer][INFO] - Use pytorch device_name: cpu
+[2026-02-22 15:52:48,577][root][INFO] - [15:52:48]   - Archetype clustering selected 3 clusters (silhouette)
+[2026-02-22 15:52:59,670][root][INFO] - [15:52:59] Running LLM-as-judge labels
+[2026-02-22 15:53:38,036][root][INFO] - [15:53:38] Loading simulation artifacts
+[2026-02-22 15:53:38,324][root][INFO] - [15:53:38] Building analysis dataframes
+[2026-02-22 15:53:38,417][root][INFO] - [15:53:38]   - Computing text embeddings for Semantic Clustering and Consensus
+[2026-02-22 15:53:39,961][sentence_transformers.SentenceTransformer][INFO] - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+[2026-02-22 15:53:41,298][sentence_transformers.SentenceTransformer][INFO] - Use pytorch device_name: cpu
+[2026-02-22 15:55:14,441][root][INFO] - [15:55:14]   - Archetype clustering selected 3 clusters (silhouette)
+[2026-02-22 15:55:25,104][root][INFO] - [15:55:25] Running LLM-as-judge labels
+[2026-02-22 15:55:25,150][root][INFO] - [15:55:25] Evaluating 4200 new actions with LLM Judge (found 0 in cache)
+[2026-02-22 15:56:48,303][root][INFO] - [15:56:48] Loading simulation artifacts
+[2026-02-22 15:56:48,664][root][INFO] - [15:56:48] Building analysis dataframes
+[2026-02-22 15:56:48,771][root][INFO] - [15:56:48]   - Computing text embeddings for Semantic Clustering and Consensus
+[2026-02-22 15:56:50,288][sentence_transformers.SentenceTransformer][INFO] - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+[2026-02-22 15:56:51,526][sentence_transformers.SentenceTransformer][INFO] - Use pytorch device_name: cpu
+[2026-02-22 15:58:23,523][root][INFO] - [15:58:23]   - Archetype clustering selected 3 clusters (silhouette)
+[2026-02-22 15:58:34,202][root][INFO] - [15:58:34] Running LLM-as-judge labels
+[2026-02-22 15:58:34,240][root][INFO] - [15:58:34] Evaluating 4200 new actions with LLM Judge (found 0 in cache)
+[2026-02-22 17:32:53,038][root][INFO] - [17:32:53] Loading simulation artifacts
+[2026-02-22 17:32:53,313][root][INFO] - [17:32:53] Building analysis dataframes
+[2026-02-22 17:32:53,424][root][INFO] - [17:32:53]   - Computing text embeddings for Semantic Clustering and Consensus
+[2026-02-22 17:32:54,879][sentence_transformers.SentenceTransformer][INFO] - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+[2026-02-22 17:32:56,185][sentence_transformers.SentenceTransformer][INFO] - Use pytorch device_name: cpu
+[2026-02-22 17:34:49,335][root][INFO] - [17:34:49]   - Archetype clustering selected 3 clusters (silhouette)
+[2026-02-22 17:35:00,614][root][INFO] - [17:35:00] Running LLM-as-judge labels
+[2026-02-22 17:35:00,662][root][INFO] - [17:35:00] Evaluating 4200 new actions with LLM Judge (found 0 in cache)
+[2026-02-22 17:35:02,487][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-7' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=litellm.AuthenticationError: GeminiException - {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "API_KEY_INVALID",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "API key not valid. Please pass a valid API key."
+      }
+    ]
+  }
+}
+>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2822, in completion
+    response = client.post(url=url, headers=headers, json=data, logging_obj=logging_obj)  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 1043, in post
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 1025, in post
+    response.raise_for_status()
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1alpha/models/gemini-3-flash-preview:generateContent?key=None'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/main.py", line 3338, in completion
+    response = vertex_chat_completion.completion(  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2826, in completion
+    raise VertexAIError(
+litellm.llms.vertex_ai.common_utils.VertexAIError: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "API_KEY_INVALID",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "API key not valid. Please pass a valid API key."
+      }
+    ]
+  }
+}
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_analysis.py", line 724, in judge_one
+    response = run_judge_completion_with_retry(payload, row)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_analysis.py", line 639, in run_judge_completion_with_retry
+    return litellm.completion(**payload)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/utils.py", line 1748, in wrapper
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/utils.py", line 1569, in wrapper
+    result = original_function(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/main.py", line 4305, in completion
+    raise exception_type(
+          ^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2398, in exception_type
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 1313, in exception_type
+    raise AuthenticationError(
+litellm.exceptions.AuthenticationError: litellm.AuthenticationError: GeminiException - {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "API_KEY_INVALID",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "API key not valid. Please pass a valid API key."
+      }
+    ]
+  }
+}
+
+[2026-02-22 17:35:02,494][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-13' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=litellm.AuthenticationError: GeminiException - {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "API_KEY_INVALID",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "API key not valid. Please pass a valid API key."
+      }
+    ]
+  }
+}
+>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2822, in completion
+    response = client.post(url=url, headers=headers, json=data, logging_obj=logging_obj)  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 1043, in post
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 1025, in post
+    response.raise_for_status()
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1alpha/models/gemini-3-flash-preview:generateContent?key=None'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/main.py", line 3338, in completion
+    response = vertex_chat_completion.completion(  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2826, in completion
+    raise VertexAIError(
+litellm.llms.vertex_ai.common_utils.VertexAIError: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "API_KEY_INVALID",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "API key not valid. Please pass a valid API key."
+      }
+    ]
+  }
+}
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_analysis.py", line 724, in judge_one
+    response = run_judge_completion_with_retry(payload, row)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_analysis.py", line 639, in run_judge_completion_with_retry
+    return litellm.completion(**payload)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/utils.py", line 1748, in wrapper
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/utils.py", line 1569, in wrapper
+    result = original_function(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/main.py", line 4305, in completion
+    raise exception_type(
+          ^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2398, in exception_type
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 1313, in exception_type
+    raise AuthenticationError(
+litellm.exceptions.AuthenticationError: litellm.AuthenticationError: GeminiException - {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "API_KEY_INVALID",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "API key not valid. Please pass a valid API key."
+      }
+    ]
+  }
+}
+
+[2026-02-22 17:35:02,502][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-12' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=litellm.AuthenticationError: GeminiException - {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "API_KEY_INVALID",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "API key not valid. Please pass a valid API key."
+      }
+    ]
+  }
+}
+>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2822, in completion
+    response = client.post(url=url, headers=headers, json=data, logging_obj=logging_obj)  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 1043, in post
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 1025, in post
+    response.raise_for_status()
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1alpha/models/gemini-3-flash-preview:generateContent?key=None'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/main.py", line 3338, in completion
+    response = vertex_chat_completion.completion(  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2826, in completion
+    raise VertexAIError(
+litellm.llms.vertex_ai.common_utils.VertexAIError: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "API_KEY_INVALID",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "API key not valid. Please pass a valid API key."
+      }
+    ]
+  }
+}
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_analysis.py", line 724, in judge_one
+    response = run_judge_completion_with_retry(payload, row)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_analysis.py", line 639, in run_judge_completion_with_retry
+    return litellm.completion(**payload)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/utils.py", line 1748, in wrapper
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/utils.py", line 1569, in wrapper
+    result = original_function(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/main.py", line 4305, in completion
+    raise exception_type(
+          ^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2398, in exception_type
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 1313, in exception_type
+    raise AuthenticationError(
+litellm.exceptions.AuthenticationError: litellm.AuthenticationError: GeminiException - {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "API_KEY_INVALID",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "API key not valid. Please pass a valid API key."
+      }
+    ]
+  }
+}
+
+[2026-02-22 17:35:02,509][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-9' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=litellm.AuthenticationError: GeminiException - {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "API_KEY_INVALID",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "API key not valid. Please pass a valid API key."
+      }
+    ]
+  }
+}
+>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2822, in completion
+    response = client.post(url=url, headers=headers, json=data, logging_obj=logging_obj)  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 1043, in post
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 1025, in post
+    response.raise_for_status()
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1alpha/models/gemini-3-flash-preview:generateContent?key=None'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/main.py", line 3338, in completion
+    response = vertex_chat_completion.completion(  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2826, in completion
+    raise VertexAIError(
+litellm.llms.vertex_ai.common_utils.VertexAIError: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "API_KEY_INVALID",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "API key not valid. Please pass a valid API key."
+      }
+    ]
+  }
+}
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_analysis.py", line 724, in judge_one
+    response = run_judge_completion_with_retry(payload, row)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_analysis.py", line 639, in run_judge_completion_with_retry
+    return litellm.completion(**payload)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/utils.py", line 1748, in wrapper
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/utils.py", line 1569, in wrapper
+    result = original_function(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/main.py", line 4305, in completion
+    raise exception_type(
+          ^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2398, in exception_type
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 1313, in exception_type
+    raise AuthenticationError(
+litellm.exceptions.AuthenticationError: litellm.AuthenticationError: GeminiException - {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "API_KEY_INVALID",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "API key not valid. Please pass a valid API key."
+      }
+    ]
+  }
+}
+
+[2026-02-22 17:35:02,518][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-6' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=litellm.AuthenticationError: GeminiException - {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "API_KEY_INVALID",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "API key not valid. Please pass a valid API key."
+      }
+    ]
+  }
+}
+>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2822, in completion
+    response = client.post(url=url, headers=headers, json=data, logging_obj=logging_obj)  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 1043, in post
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 1025, in post
+    response.raise_for_status()
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1alpha/models/gemini-3-flash-preview:generateContent?key=None'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/main.py", line 3338, in completion
+    response = vertex_chat_completion.completion(  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2826, in completion
+    raise VertexAIError(
+litellm.llms.vertex_ai.common_utils.VertexAIError: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "API_KEY_INVALID",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "API key not valid. Please pass a valid API key."
+      }
+    ]
+  }
+}
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_analysis.py", line 724, in judge_one
+    response = run_judge_completion_with_retry(payload, row)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_analysis.py", line 639, in run_judge_completion_with_retry
+    return litellm.completion(**payload)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/utils.py", line 1748, in wrapper
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/utils.py", line 1569, in wrapper
+    result = original_function(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/main.py", line 4305, in completion
+    raise exception_type(
+          ^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2398, in exception_type
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 1313, in exception_type
+    raise AuthenticationError(
+litellm.exceptions.AuthenticationError: litellm.AuthenticationError: GeminiException - {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "API_KEY_INVALID",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "API key not valid. Please pass a valid API key."
+      }
+    ]
+  }
+}
+
+[2026-02-22 17:35:02,577][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-3' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=litellm.AuthenticationError: GeminiException - {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "API_KEY_INVALID",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "API key not valid. Please pass a valid API key."
+      }
+    ]
+  }
+}
+>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2822, in completion
+    response = client.post(url=url, headers=headers, json=data, logging_obj=logging_obj)  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 1043, in post
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 1025, in post
+    response.raise_for_status()
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1alpha/models/gemini-3-flash-preview:generateContent?key=None'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/main.py", line 3338, in completion
+    response = vertex_chat_completion.completion(  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2826, in completion
+    raise VertexAIError(
+litellm.llms.vertex_ai.common_utils.VertexAIError: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "API_KEY_INVALID",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "API key not valid. Please pass a valid API key."
+      }
+    ]
+  }
+}
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_analysis.py", line 724, in judge_one
+    response = run_judge_completion_with_retry(payload, row)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_analysis.py", line 639, in run_judge_completion_with_retry
+    return litellm.completion(**payload)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/utils.py", line 1748, in wrapper
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/utils.py", line 1569, in wrapper
+    result = original_function(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/main.py", line 4305, in completion
+    raise exception_type(
+          ^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2398, in exception_type
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 1313, in exception_type
+    raise AuthenticationError(
+litellm.exceptions.AuthenticationError: litellm.AuthenticationError: GeminiException - {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "API_KEY_INVALID",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "API key not valid. Please pass a valid API key."
+      }
+    ]
+  }
+}
+
+[2026-02-22 17:35:02,593][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-4' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=litellm.AuthenticationError: GeminiException - {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "API_KEY_INVALID",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "API key not valid. Please pass a valid API key."
+      }
+    ]
+  }
+}
+>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2822, in completion
+    response = client.post(url=url, headers=headers, json=data, logging_obj=logging_obj)  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 1043, in post
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 1025, in post
+    response.raise_for_status()
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1alpha/models/gemini-3-flash-preview:generateContent?key=None'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/main.py", line 3338, in completion
+    response = vertex_chat_completion.completion(  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2826, in completion
+    raise VertexAIError(
+litellm.llms.vertex_ai.common_utils.VertexAIError: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "API_KEY_INVALID",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "API key not valid. Please pass a valid API key."
+      }
+    ]
+  }
+}
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_analysis.py", line 724, in judge_one
+    response = run_judge_completion_with_retry(payload, row)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_analysis.py", line 639, in run_judge_completion_with_retry
+    return litellm.completion(**payload)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/utils.py", line 1748, in wrapper
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/utils.py", line 1569, in wrapper
+    result = original_function(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/main.py", line 4305, in completion
+    raise exception_type(
+          ^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2398, in exception_type
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 1313, in exception_type
+    raise AuthenticationError(
+litellm.exceptions.AuthenticationError: litellm.AuthenticationError: GeminiException - {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "API_KEY_INVALID",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "API key not valid. Please pass a valid API key."
+      }
+    ]
+  }
+}
+
+[2026-02-22 17:35:02,600][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-2' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=litellm.AuthenticationError: GeminiException - {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "API_KEY_INVALID",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "API key not valid. Please pass a valid API key."
+      }
+    ]
+  }
+}
+>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2822, in completion
+    response = client.post(url=url, headers=headers, json=data, logging_obj=logging_obj)  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 1043, in post
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 1025, in post
+    response.raise_for_status()
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1alpha/models/gemini-3-flash-preview:generateContent?key=None'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/main.py", line 3338, in completion
+    response = vertex_chat_completion.completion(  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2826, in completion
+    raise VertexAIError(
+litellm.llms.vertex_ai.common_utils.VertexAIError: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "API_KEY_INVALID",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "API key not valid. Please pass a valid API key."
+      }
+    ]
+  }
+}
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_analysis.py", line 724, in judge_one
+    response = run_judge_completion_with_retry(payload, row)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_analysis.py", line 639, in run_judge_completion_with_retry
+    return litellm.completion(**payload)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/utils.py", line 1748, in wrapper
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/utils.py", line 1569, in wrapper
+    result = original_function(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/main.py", line 4305, in completion
+    raise exception_type(
+          ^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2398, in exception_type
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 1313, in exception_type
+    raise AuthenticationError(
+litellm.exceptions.AuthenticationError: litellm.AuthenticationError: GeminiException - {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "API_KEY_INVALID",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "API key not valid. Please pass a valid API key."
+      }
+    ]
+  }
+}
+
+[2026-02-22 17:35:46,605][root][INFO] - [17:35:46] Loading simulation artifacts
+[2026-02-22 17:35:47,006][root][INFO] - [17:35:47] Building analysis dataframes
+[2026-02-22 17:35:47,100][root][INFO] - [17:35:47]   - Computing text embeddings for Semantic Clustering and Consensus
+[2026-02-22 17:35:48,652][sentence_transformers.SentenceTransformer][INFO] - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+[2026-02-22 17:35:49,927][sentence_transformers.SentenceTransformer][INFO] - Use pytorch device_name: cpu
+[2026-02-22 17:37:28,649][root][INFO] - [17:37:28]   - Archetype clustering selected 3 clusters (silhouette)
+[2026-02-22 17:37:39,265][root][INFO] - [17:37:39] Running LLM-as-judge labels
+[2026-02-22 17:37:39,307][root][INFO] - [17:37:39] Evaluating 4200 new actions with LLM Judge (found 0 in cache)
+[2026-02-22 17:38:23,605][root][WARNING] - LLM judge transient failure for public_goods/bfi_only g23 r1 s1 aPersona-014 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.26s
+[2026-02-22 17:38:37,750][root][WARNING] - LLM judge transient failure for negotiation/life_story_and_bfi g7 r2 s2 aPersona-084 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.10s
+[2026-02-22 17:38:59,253][root][WARNING] - LLM judge transient failure for public_goods/bfi_only g1 r2 s2 aPersona-092 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.88s
+[2026-02-22 17:39:02,297][root][WARNING] - LLM judge transient failure for public_goods/life_story_only g14 r3 s3 aPersona-052 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.86s
+[2026-02-22 17:39:02,703][root][WARNING] - LLM judge transient failure for negotiation/life_story_only g17 r3 s3 aPersona-044 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.87s
+[2026-02-22 17:39:14,160][root][WARNING] - LLM judge transient failure for public_goods/bfi_only g1 r6 s6 aPersona-092 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.81s
+[2026-02-22 17:39:21,917][root][WARNING] - LLM judge transient failure for public_goods/bfi_only g1 r6 s6 aPersona-010 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.08s
+[2026-02-22 17:39:33,544][root][WARNING] - LLM judge transient failure for public_goods/life_story_only g15 r3 s3 aPersona-069 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.82s
+[2026-02-22 17:39:38,182][root][WARNING] - LLM judge transient failure for negotiation/life_story_and_bfi g10 r1 s1 aPersona-086 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.10s
+[2026-02-22 17:39:38,705][root][WARNING] - LLM judge transient failure for collaboration/bfi_only g4 r2 s2 aPersona-073 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.23s
+[2026-02-22 17:40:00,052][root][WARNING] - LLM judge transient failure for collaboration/bfi_only g5 r1 s1 aPersona-038 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.19s
+[2026-02-22 17:40:15,090][root][WARNING] - LLM judge transient failure for collaboration/bfi_only g5 r4 s4 aPersona-093 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.04s
+[2026-02-22 17:40:15,174][root][WARNING] - LLM judge transient failure for public_goods/life_story_only g16 r4 s4 aPersona-025 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.12s
+[2026-02-22 17:40:22,069][root][WARNING] - LLM judge transient failure for negotiation/life_story_and_bfi g11 r3 s3 aPersona-041 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.97s
+[2026-02-22 17:40:22,290][root][WARNING] - LLM judge transient failure for public_goods/life_story_and_bfi g10 r3 s3 aPersona-086 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.24s
+[2026-02-22 17:40:28,542][root][WARNING] - LLM judge transient failure for collaboration/bfi_only g6 r2 s2 aPersona-031 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.81s
+[2026-02-22 17:40:32,567][root][WARNING] - LLM judge transient failure for public_goods/life_story_only g16 r6 s6 aPersona-007 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.25s
+[2026-02-22 17:40:38,366][root][WARNING] - LLM judge transient failure for negotiation/life_story_only g21 r2 s2 aPersona-089 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.13s
+[2026-02-22 17:40:38,532][root][WARNING] - LLM judge transient failure for public_goods/life_story_and_bfi g10 r6 s6 aPersona-053 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.89s
+[2026-02-22 17:40:44,284][root][WARNING] - LLM judge transient failure for collaboration/life_story_and_bfi g16 r4 s4 aPersona-007 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.21s
+[2026-02-22 17:40:50,951][root][WARNING] - LLM judge transient failure for public_goods/life_story_only g17 r3 s3 aPersona-020 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.02s
+[2026-02-22 17:41:01,971][root][WARNING] - LLM judge transient failure for collaboration/life_story_and_bfi g17 r3 s3 aPersona-020 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.07s
+[2026-02-22 17:41:17,777][root][WARNING] - LLM judge transient failure for negotiation/life_story_only g23 r2 s2 aPersona-070 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.18s
+[2026-02-22 17:41:18,608][root][WARNING] - LLM judge transient failure for collaboration/bfi_only g8 r2 s2 aPersona-034 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.00s
+[2026-02-22 17:41:21,474][root][WARNING] - LLM judge transient failure for collaboration/bfi_only g8 r2 s2 aPersona-034 (attempt 2/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 2.10s
+[2026-02-22 17:41:25,347][root][WARNING] - LLM judge transient failure for public_goods/bfi_only g2 r2 s2 aPersona-002 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.87s
+[2026-02-22 17:41:28,073][root][WARNING] - LLM judge transient failure for public_goods/bfi_only g25 r1 s1 aPersona-004 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.08s
+[2026-02-22 17:41:43,897][root][WARNING] - LLM judge transient failure for collaboration/life_story_and_bfi g19 r2 s2 aPersona-054 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.06s
+[2026-02-22 17:41:53,619][root][WARNING] - LLM judge transient failure for collaboration/bfi_only g9 r3 s3 aPersona-075 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.89s
+[2026-02-22 17:42:17,769][root][WARNING] - LLM judge transient failure for collaboration/bfi_only g10 r2 s2 aPersona-086 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.82s
+[2026-02-22 17:42:23,542][root][WARNING] - LLM judge transient failure for negotiation/life_story_and_bfi g16 r3 s3 aPersona-025 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.30s
+[2026-02-22 17:42:24,748][root][WARNING] - LLM judge transient failure for public_goods/life_story_and_bfi g13 r5 s5 aPersona-047 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.94s
+[2026-02-22 17:42:35,077][root][WARNING] - LLM judge transient failure for negotiation/life_story_and_bfi g17 r2 s2 aPersona-083 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.25s
+[2026-02-22 17:43:03,191][root][WARNING] - LLM judge transient failure for negotiation/life_story_and_bfi g18 r3 s3 aPersona-091 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.81s
+[2026-02-22 17:43:04,043][root][WARNING] - LLM judge transient failure for negotiation/bfi_only g3 r3 s3 aPersona-074 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.82s
+[2026-02-22 17:43:13,264][root][WARNING] - LLM judge transient failure for public_goods/life_story_and_bfi g15 r1 s1 aPersona-063 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.29s
+[2026-02-22 17:43:23,961][root][WARNING] - LLM judge transient failure for public_goods/bfi_only g5 r4 s4 aPersona-049 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.98s
+[2026-02-22 17:43:26,239][root][WARNING] - LLM judge transient failure for negotiation/life_story_only g23 r3 s3 aPersona-014 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.23s
+[2026-02-22 17:43:27,594][root][WARNING] - LLM judge transient failure for collaboration/bfi_only g13 r2 s2 aPersona-008 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.02s
+[2026-02-22 17:43:39,808][root][WARNING] - LLM judge transient failure for negotiation/life_story_and_bfi g19 r3 s3 aPersona-054 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.00s
+[2026-02-22 17:43:41,339][root][WARNING] - LLM judge transient failure for collaboration/life_story_and_bfi g23 r4 s4 aPersona-087 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.17s
+[2026-02-22 17:43:44,194][root][WARNING] - LLM judge transient failure for negotiation/life_story_and_bfi g19 r4 s4 aPersona-058 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.27s
+[2026-02-22 17:43:47,301][root][WARNING] - LLM judge transient failure for collaboration/bfi_only g14 r1 s1 aPersona-017 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.82s
+[2026-02-22 17:43:50,850][root][WARNING] - LLM judge transient failure for public_goods/life_story_and_bfi g15 r6 s6 aPersona-023 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.85s
+[2026-02-22 17:43:58,583][root][WARNING] - LLM judge transient failure for negotiation/bfi_only g5 r2 s2 aPersona-077 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.22s
+[2026-02-22 17:44:02,938][root][WARNING] - LLM judge transient failure for collaboration/bfi_only g14 r3 s3 aPersona-039 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.16s
+[2026-02-22 17:44:07,053][root][WARNING] - LLM judge transient failure for collaboration/bfi_only g14 r4 s4 aPersona-052 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.99s
+[2026-02-22 17:44:16,453][root][WARNING] - LLM judge transient failure for public_goods/bfi_only g6 r3 s3 aPersona-097 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.14s
+[2026-02-22 17:44:30,784][root][WARNING] - LLM judge transient failure for negotiation/bfi_only g6 r2 s2 aPersona-022 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.04s
+[2026-02-22 17:44:32,822][root][WARNING] - LLM judge transient failure for negotiation/bfi_only g6 r2 s2 aPersona-033 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.14s
+[2026-02-22 17:44:41,652][root][WARNING] - LLM judge transient failure for negotiation/life_story_and_bfi g21 r1 s1 aPersona-089 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.04s
+[2026-02-22 17:44:45,920][root][WARNING] - LLM judge transient failure for collaboration/bfi_only g15 r4 s4 aPersona-023 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.12s
+[2026-02-22 17:44:47,837][root][WARNING] - LLM judge transient failure for negotiation/life_story_and_bfi g21 r3 s3 aPersona-089 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.91s
+[2026-02-22 17:44:48,037][root][WARNING] - LLM judge transient failure for collaboration/life_story_only g1 r1 s1 aPersona-092 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.90s
+[2026-02-22 17:44:51,108][root][WARNING] - LLM judge transient failure for public_goods/bfi_only g7 r2 s2 aPersona-050 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.24s
+[2026-02-22 17:44:57,981][root][WARNING] - LLM judge transient failure for negotiation/bfi_only g7 r2 s2 aPersona-081 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.96s
+[2026-02-22 17:45:06,125][root][WARNING] - LLM judge transient failure for negotiation/life_story_and_bfi g22 r2 s2 aPersona-098 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.19s
+[2026-02-22 17:45:13,475][root][WARNING] - LLM judge transient failure for negotiation/bfi_only g7 r4 s4 aPersona-050 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.01s
+[2026-02-22 17:45:15,327][root][WARNING] - LLM judge transient failure for collaboration/life_story_only g2 r1 s1 aPersona-002 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.96s
+[2026-02-22 17:45:22,454][root][WARNING] - LLM judge transient failure for collaboration/life_story_only g2 r2 s2 aPersona-066 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.98s
+[2026-02-22 17:45:24,351][root][WARNING] - LLM judge transient failure for negotiation/bfi_only g7 r4 s4 aPersona-027 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.18s
+[2026-02-22 17:45:26,260][root][WARNING] - LLM judge transient failure for collaboration/life_story_only g2 r2 s2 aPersona-071 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.02s
+[2026-02-22 17:45:28,542][root][WARNING] - LLM judge transient failure for negotiation/life_story_and_bfi g23 r1 s1 aPersona-070 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.09s
+[2026-02-22 17:45:29,577][root][WARNING] - LLM judge transient failure for negotiation/bfi_only g8 r2 s2 aPersona-088 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.82s
+[2026-02-22 17:45:30,655][root][WARNING] - LLM judge transient failure for collaboration/life_story_only g2 r2 s2 aPersona-071 (attempt 2/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.99s
+[2026-02-22 17:45:35,948][root][WARNING] - LLM judge transient failure for negotiation/bfi_only g8 r1 s1 aPersona-048 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.10s
+[2026-02-22 17:45:38,670][root][WARNING] - LLM judge transient failure for negotiation/life_story_and_bfi g23 r2 s2 aPersona-087 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.13s
+[2026-02-22 17:45:42,373][root][WARNING] - LLM judge transient failure for public_goods/life_story_only g21 r2 s2 aPersona-065 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.80s
+[2026-02-22 17:45:45,468][root][WARNING] - LLM judge transient failure for negotiation/bfi_only g8 r3 s3 aPersona-048 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.11s
+[2026-02-22 17:45:53,128][root][WARNING] - LLM judge transient failure for negotiation/bfi_only g9 r1 s1 aPersona-060 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.11s
+[2026-02-22 17:46:08,584][root][WARNING] - LLM judge transient failure for collaboration/life_story_only g3 r4 s4 aPersona-011 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.81s
+[2026-02-22 17:46:25,760][root][WARNING] - LLM judge transient failure for public_goods/bfi_only g9 r3 s3 aPersona-075 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.15s
+[2026-02-22 17:46:26,254][root][WARNING] - LLM judge transient failure for negotiation/bfi_only g10 r2 s2 aPersona-099 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.98s
+[2026-02-22 17:46:32,732][root][WARNING] - LLM judge transient failure for public_goods/life_story_only g22 r3 s3 aPersona-055 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.25s
+[2026-02-22 17:46:44,322][root][WARNING] - LLM judge transient failure for negotiation/life_story_and_bfi g25 r3 s3 aPersona-082 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.04s
+[2026-02-22 17:46:46,470][root][WARNING] - LLM judge transient failure for negotiation/life_story_and_bfi g25 r4 s4 aPersona-095 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.87s
+[2026-02-22 17:46:47,394][root][WARNING] - LLM judge transient failure for public_goods/life_story_only g22 r4 s4 aPersona-055 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.88s
+[2026-02-22 17:46:52,325][root][WARNING] - LLM judge transient failure for negotiation/bfi_only g11 r1 s1 aPersona-040 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.29s
+[2026-02-22 17:47:03,161][root][WARNING] - LLM judge transient failure for collaboration/life_story_and_bfi g1 r2 s2 aPersona-010 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.91s
+[2026-02-22 17:47:04,494][root][WARNING] - LLM judge transient failure for public_goods/life_story_only g23 r2 s2 aPersona-070 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.18s
+[2026-02-22 17:47:26,628][root][WARNING] - LLM judge transient failure for collaboration/life_story_only g6 r4 s4 aPersona-022 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.03s
+[2026-02-22 17:47:33,673][root][WARNING] - LLM judge transient failure for public_goods/bfi_only g11 r1 s1 aPersona-041 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.94s
+[2026-02-22 17:47:38,755][root][WARNING] - LLM judge transient failure for public_goods/bfi_only g11 r2 s2 aPersona-041 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.12s
+[2026-02-22 17:47:44,195][root][WARNING] - LLM judge transient failure for collaboration/life_story_and_bfi g3 r1 s1 aPersona-011 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.83s
+[2026-02-22 17:47:52,217][root][WARNING] - LLM judge transient failure for collaboration/bfi_only g22 r4 s4 aPersona-098 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.23s
+[2026-02-22 17:47:52,979][root][WARNING] - LLM judge transient failure for public_goods/bfi_only g11 r5 s5 aPersona-024 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.96s
+[2026-02-22 17:47:56,928][root][WARNING] - LLM judge transient failure for collaboration/bfi_only g22 r4 s4 aPersona-076 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.19s
+[2026-02-22 17:47:58,501][root][WARNING] - LLM judge transient failure for collaboration/bfi_only g23 r1 s1 aPersona-012 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.93s
+[2026-02-22 17:47:59,469][root][WARNING] - LLM judge transient failure for public_goods/life_story_and_bfi g21 r5 s5 aPersona-028 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.13s
+[2026-02-22 17:48:13,308][root][WARNING] - LLM judge transient failure for public_goods/bfi_only g12 r2 s2 aPersona-019 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.24s
+[2026-02-22 17:48:24,826][root][WARNING] - LLM judge transient failure for collaboration/bfi_only g23 r4 s4 aPersona-012 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.00s
+[2026-02-22 17:48:27,437][root][WARNING] - LLM judge transient failure for public_goods/bfi_only g12 r3 s3 aPersona-062 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.90s
+[2026-02-22 17:48:50,897][root][WARNING] - LLM judge transient failure for negotiation/bfi_only g15 r2 s2 aPersona-023 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.84s
+[2026-02-22 17:49:09,243][root][WARNING] - LLM judge transient failure for public_goods/life_story_only g1 r6 s6 aPersona-042 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.12s
+[2026-02-22 17:49:23,760][root][WARNING] - LLM judge transient failure for negotiation/life_story_only g1 r2 s2 aPersona-043 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.99s
+[2026-02-22 17:49:29,545][root][WARNING] - LLM judge transient failure for collaboration/life_story_and_bfi g6 r2 s2 aPersona-022 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.24s
+[2026-02-22 17:49:34,702][root][WARNING] - LLM judge transient failure for collaboration/bfi_only g25 r2 s2 aPersona-095 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.05s
+[2026-02-22 17:49:34,815][root][WARNING] - LLM judge transient failure for negotiation/life_story_only g1 r4 s4 aPersona-043 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.91s
+[2026-02-22 17:49:38,823][root][WARNING] - LLM judge transient failure for public_goods/life_story_only g3 r6 s6 aPersona-016 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.29s
+[2026-02-22 17:49:40,759][root][WARNING] - LLM judge transient failure for collaboration/bfi_only g25 r4 s4 aPersona-082 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.15s
+[2026-02-22 17:49:44,971][root][WARNING] - LLM judge transient failure for collaboration/bfi_only g25 r4 s4 aPersona-082 (attempt 2/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.87s
+[2026-02-22 17:49:47,027][root][WARNING] - LLM judge transient failure for public_goods/life_story_and_bfi g23 r6 s6 aPersona-012 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.90s
+[2026-02-22 17:49:53,609][root][WARNING] - LLM judge transient failure for public_goods/life_story_only g4 r2 s2 aPersona-056 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.25s
+[2026-02-22 17:49:55,522][root][WARNING] - LLM judge transient failure for public_goods/life_story_and_bfi g24 r1 s1 aPersona-018 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.89s
+[2026-02-22 17:49:55,523][root][WARNING] - LLM judge transient failure for negotiation/life_story_only g2 r1 s1 aPersona-071 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.25s
+[2026-02-22 17:50:03,178][root][WARNING] - LLM judge transient failure for negotiation/life_story_only g2 r3 s3 aPersona-002 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.90s
+[2026-02-22 17:50:07,586][root][WARNING] - LLM judge transient failure for public_goods/bfi_only g14 r2 s2 aPersona-039 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.87s
+[2026-02-22 17:50:08,877][root][WARNING] - LLM judge transient failure for collaboration/life_story_and_bfi g7 r2 s2 aPersona-027 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.00s
+[2026-02-22 17:50:09,570][root][WARNING] - LLM judge transient failure for public_goods/life_story_and_bfi g1 r3 s3 aPersona-092 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.87s
+[2026-02-22 17:50:10,513][root][WARNING] - LLM judge transient failure for public_goods/life_story_and_bfi g24 r2 s2 aPersona-018 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.89s
+[2026-02-22 17:50:23,008][root][WARNING] - LLM judge transient failure for public_goods/life_story_and_bfi g24 r4 s4 aPersona-029 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.22s
+[2026-02-22 17:50:23,130][root][WARNING] - LLM judge transient failure for collaboration/life_story_only g12 r2 s2 aPersona-067 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.04s
+[2026-02-22 17:50:29,925][root][WARNING] - LLM judge transient failure for negotiation/bfi_only g17 r4 s4 aPersona-044 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.16s
+[2026-02-22 17:50:44,838][root][WARNING] - LLM judge transient failure for collaboration/life_story_and_bfi g8 r2 s2 aPersona-048 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.97s
+[2026-02-22 17:50:55,409][root][WARNING] - LLM judge transient failure for negotiation/bfi_only g19 r1 s1 aPersona-058 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.99s
+[2026-02-22 17:51:02,073][root][WARNING] - LLM judge transient failure for negotiation/life_story_only g4 r2 s2 aPersona-057 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.87s
+[2026-02-22 17:51:05,546][root][WARNING] - LLM judge transient failure for public_goods/life_story_only g5 r4 s4 aPersona-093 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.92s
+[2026-02-22 17:51:07,016][root][WARNING] - LLM judge transient failure for collaboration/life_story_only g13 r3 s3 aPersona-100 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.14s
+[2026-02-22 17:51:27,799][root][WARNING] - LLM judge transient failure for public_goods/bfi_only g15 r6 s6 aPersona-023 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.98s
+[2026-02-22 17:51:42,995][root][WARNING] - LLM judge transient failure for negotiation/life_story_and_bfi g1 r1 s1 aPersona-042 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.85s
+[2026-02-22 17:51:47,397][root][WARNING] - LLM judge transient failure for negotiation/life_story_and_bfi g1 r1 s1 aPersona-042 (attempt 2/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.71s
+[2026-02-22 17:51:47,954][root][WARNING] - LLM judge transient failure for collaboration/life_story_and_bfi g10 r2 s2 aPersona-013 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.02s
+[2026-02-22 17:51:58,188][root][WARNING] - LLM judge transient failure for negotiation/bfi_only g20 r4 s4 aPersona-085 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.25s
+[2026-02-22 17:52:00,440][root][WARNING] - LLM judge transient failure for negotiation/life_story_and_bfi g1 r3 s3 aPersona-010 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.17s
+[2026-02-22 17:52:01,152][root][WARNING] - LLM judge transient failure for collaboration/life_story_only g15 r2 s2 aPersona-059 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.88s
+[2026-02-22 17:52:06,370][root][WARNING] - LLM judge transient failure for collaboration/life_story_and_bfi g10 r4 s4 aPersona-013 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.90s
+[2026-02-22 17:52:13,081][root][WARNING] - LLM judge transient failure for negotiation/life_story_and_bfi g2 r1 s1 aPersona-051 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.14s
+[2026-02-22 17:52:16,179][root][WARNING] - LLM judge transient failure for negotiation/life_story_and_bfi g2 r1 s1 aPersona-051 (attempt 2/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.98s
+[2026-02-22 17:52:22,748][root][WARNING] - LLM judge transient failure for collaboration/life_story_and_bfi g11 r2 s2 aPersona-041 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.94s
+[2026-02-22 17:52:23,147][root][WARNING] - LLM judge transient failure for collaboration/life_story_only g15 r4 s4 aPersona-069 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.28s
+[2026-02-22 17:52:31,904][root][WARNING] - LLM judge transient failure for public_goods/life_story_and_bfi g4 r3 s3 aPersona-056 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.97s
+[2026-02-22 17:52:33,925][root][WARNING] - LLM judge transient failure for public_goods/life_story_only g7 r3 s3 aPersona-081 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.14s
+[2026-02-22 17:52:39,966][root][WARNING] - LLM judge transient failure for collaboration/life_story_only g16 r2 s2 aPersona-025 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.00s
+[2026-02-22 17:52:40,605][root][WARNING] - LLM judge transient failure for negotiation/life_story_and_bfi g2 r4 s4 aPersona-002 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.03s
+[2026-02-22 17:52:43,179][root][WARNING] - LLM judge transient failure for public_goods/bfi_only g17 r3 s3 aPersona-020 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.87s
+[2026-02-22 17:52:47,429][root][WARNING] - LLM judge transient failure for collaboration/life_story_only g16 r3 s3 aPersona-025 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.87s
+[2026-02-22 17:52:56,447][root][WARNING] - LLM judge transient failure for collaboration/life_story_only g16 r3 s3 aPersona-025 (attempt 2/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.96s
+[2026-02-22 17:53:11,008][root][WARNING] - LLM judge transient failure for public_goods/life_story_only g8 r1 s1 aPersona-088 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.16s
+[2026-02-22 17:53:17,238][root][WARNING] - LLM judge transient failure for negotiation/bfi_only g23 r1 s1 aPersona-014 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.11s
+[2026-02-22 17:53:34,883][root][WARNING] - LLM judge transient failure for collaboration/life_story_and_bfi g13 r3 s3 aPersona-035 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.94s
+[2026-02-22 17:53:34,898][root][WARNING] - LLM judge transient failure for public_goods/life_story_only g8 r4 s4 aPersona-088 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.13s
+[2026-02-22 17:53:37,141][root][WARNING] - LLM judge transient failure for public_goods/life_story_only g8 r4 s4 aPersona-034 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.18s
+[2026-02-22 17:53:38,023][root][WARNING] - LLM judge transient failure for negotiation/life_story_only g8 r4 s4 aPersona-048 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.81s
+[2026-02-22 17:53:39,338][root][WARNING] - LLM judge transient failure for collaboration/life_story_only g18 r1 s1 aPersona-001 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.97s
+[2026-02-22 17:54:01,175][root][WARNING] - LLM judge transient failure for public_goods/life_story_only g9 r2 s2 aPersona-064 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.22s
+[2026-02-22 17:54:04,032][root][WARNING] - LLM judge transient failure for negotiation/life_story_only g10 r1 s1 aPersona-099 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.27s
+[2026-02-22 17:54:13,068][root][WARNING] - LLM judge transient failure for collaboration/life_story_only g19 r3 s3 aPersona-058 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.25s
+[2026-02-22 17:54:16,014][root][WARNING] - LLM judge transient failure for negotiation/bfi_only g25 r2 s2 aPersona-015 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.01s
+[2026-02-22 17:54:17,807][root][WARNING] - LLM judge transient failure for public_goods/bfi_only g19 r4 s4 aPersona-094 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.19s
+[2026-02-22 17:54:18,763][root][WARNING] - LLM judge transient failure for negotiation/bfi_only g25 r2 s2 aPersona-015 (attempt 2/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.88s
+[2026-02-22 17:54:37,221][root][WARNING] - LLM judge transient failure for collaboration/life_story_only g20 r3 s3 aPersona-072 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.19s
+[2026-02-22 17:54:38,725][root][WARNING] - LLM judge transient failure for public_goods/life_story_only g10 r2 s2 aPersona-086 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.00s
+[2026-02-22 17:54:56,378][root][WARNING] - LLM judge transient failure for public_goods/life_story_only g10 r4 s4 aPersona-086 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.10s
+[2026-02-22 17:54:57,400][root][WARNING] - LLM judge transient failure for collaboration/bfi_only g2 r1 s1 aPersona-071 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.11s
+[2026-02-22 17:54:58,816][root][WARNING] - LLM judge transient failure for negotiation/life_story_only g12 r2 s2 aPersona-061 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.30s
+[2026-02-22 17:55:00,459][root][WARNING] - LLM judge transient failure for public_goods/life_story_and_bfi g7 r5 s5 aPersona-050 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.21s
+[2026-02-22 17:55:03,731][root][WARNING] - LLM judge transient failure for public_goods/bfi_only g20 r6 s6 aPersona-072 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.00s
+[2026-02-22 17:55:06,618][root][WARNING] - LLM judge transient failure for collaboration/life_story_only g21 r4 s4 aPersona-030 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.21s
+[2026-02-22 17:55:12,206][root][WARNING] - LLM judge transient failure for public_goods/life_story_only g11 r2 s2 aPersona-024 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.93s
+[2026-02-22 17:55:13,997][root][WARNING] - LLM judge transient failure for collaboration/bfi_only g2 r4 s4 aPersona-002 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.08s
+[2026-02-22 17:55:21,236][root][WARNING] - LLM judge transient failure for public_goods/bfi_only g21 r3 s3 aPersona-028 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.97s
+[2026-02-22 17:55:21,404][root][WARNING] - LLM judge transient failure for collaboration/bfi_only g3 r2 s2 aPersona-016 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.99s
+[2026-02-22 17:55:47,151][root][INFO] - [17:55:47] Running regressions
+[2026-02-22 17:55:47,176][root][INFO] - [17:55:47]   - Fitting public_goods_action_share [model_1]
+[2026-02-22 17:55:47,227][root][INFO] - [17:55:47]   - Fitting public_goods_action_share [model_2]
+[2026-02-22 17:55:47,253][root][INFO] - [17:55:47]   - Fitting public_goods_action_share [model_3]
+[2026-02-22 17:55:47,342][root][INFO] - [17:55:47]   - Fitting negotiation_fairness [model_1]
+[2026-02-22 17:55:47,356][root][INFO] - [17:55:47]   - Fitting negotiation_fairness [model_2]
+[2026-02-22 17:55:47,378][root][INFO] - [17:55:47]   - Fitting negotiation_fairness [model_3]
+[2026-02-22 17:55:47,448][root][INFO] - [17:55:47]   - Fitting pooled_cooperation [model_1]
+[2026-02-22 17:55:47,480][root][INFO] - [17:55:47]   - Fitting pooled_cooperation [model_2]
+[2026-02-22 17:55:47,522][root][INFO] - [17:55:47]   - Fitting pooled_cooperation [model_3]
+[2026-02-22 17:55:47,634][root][INFO] - [17:55:47]   - Fitting pooled_reward [model_1]
+[2026-02-22 17:55:47,680][root][INFO] - [17:55:47]   - Fitting pooled_reward [model_2]
+[2026-02-22 17:55:47,731][root][INFO] - [17:55:47]   - Fitting pooled_reward [model_3]
+[2026-02-22 17:55:47,860][root][INFO] - [17:55:47]   - Fitting judged_fairness [model_1]
+[2026-02-22 17:55:47,903][root][INFO] - [17:55:47]   - Fitting judged_fairness [model_2]
+[2026-02-22 17:55:47,957][root][INFO] - [17:55:47]   - Fitting judged_fairness [model_3]
+[2026-02-22 17:55:48,068][root][INFO] - [17:55:48]   - Fitting judged_cooperative_intent [model_1]
+[2026-02-22 17:55:48,113][root][INFO] - [17:55:48]   - Fitting judged_cooperative_intent [model_2]
+[2026-02-22 17:55:48,164][root][INFO] - [17:55:48]   - Fitting judged_cooperative_intent [model_3]
+[2026-02-22 17:55:48,278][root][INFO] - [17:55:48]   - Fitting judged_strategic_constructiveness [model_1]
+[2026-02-22 17:55:48,319][root][INFO] - [17:55:48]   - Fitting judged_strategic_constructiveness [model_2]
+[2026-02-22 17:55:48,369][root][INFO] - [17:55:48]   - Fitting judged_strategic_constructiveness [model_3]
+[2026-02-22 17:55:48,493][root][INFO] - [17:55:48]   - Fitting judged_leadership [model_1]
+[2026-02-22 17:55:48,554][root][INFO] - [17:55:48]   - Fitting judged_leadership [model_2]
+[2026-02-22 17:55:48,620][root][INFO] - [17:55:48]   - Fitting judged_leadership [model_3]
+[2026-02-22 17:55:48,729][root][INFO] - [17:55:48]   - Fitting judged_toxicity [model_1]
+[2026-02-22 17:55:48,784][root][INFO] - [17:55:48]   - Fitting judged_toxicity [model_2]
+[2026-02-22 17:55:48,838][root][INFO] - [17:55:48]   - Fitting judged_toxicity [model_3]
+[2026-02-22 17:55:48,989][root][INFO] - [17:55:48] Generating plots
+[2026-02-22 17:56:14,698][root][INFO] - [17:56:14] Generating tables
+[2026-02-22 17:56:30,921][root][INFO] - [17:56:30] Wrote analysis summary to /Users/user_1/Desktop/agents-pset-2-code/outputs/results/summary.json

@@ -1,0 +1,3092 @@
+[2026-02-22 05:16:09,043][root][INFO] - [05:16:09] Loading input data
+[2026-02-22 05:16:09,048][root][INFO] - [05:16:09] Prepared 25 groups and 100 personas
+[2026-02-22 05:16:09,048][root][INFO] - [05:16:09] Running iteration [life_story_only]
+[2026-02-22 05:19:53,377][root][INFO] - [05:19:53] Loading input data
+[2026-02-22 05:19:53,381][root][INFO] - [05:19:53] Prepared 25 groups and 100 personas
+[2026-02-22 05:19:53,381][root][INFO] - [05:19:53] Running iteration [life_story_only]
+[2026-02-22 05:19:53,723][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-30' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=AttributeError("'LLMAgent' object has no attribute '_build_prompt'")>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 20, in act_with_trace
+    prompt = self._build_prompt(observation)
+             ^^^^^^^^^^^^^^^^^^
+AttributeError: 'LLMAgent' object has no attribute '_build_prompt'
+[2026-02-22 05:19:53,725][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-33' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=AttributeError("'LLMAgent' object has no attribute '_build_prompt'")>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 20, in act_with_trace
+    prompt = self._build_prompt(observation)
+             ^^^^^^^^^^^^^^^^^^
+AttributeError: 'LLMAgent' object has no attribute '_build_prompt'
+[2026-02-22 05:19:53,726][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-37' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=AttributeError("'LLMAgent' object has no attribute '_build_prompt'")>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 20, in act_with_trace
+    prompt = self._build_prompt(observation)
+             ^^^^^^^^^^^^^^^^^^
+AttributeError: 'LLMAgent' object has no attribute '_build_prompt'
+[2026-02-22 05:19:53,728][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-41' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=AttributeError("'LLMAgent' object has no attribute '_build_prompt'")>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 20, in act_with_trace
+    prompt = self._build_prompt(observation)
+             ^^^^^^^^^^^^^^^^^^
+AttributeError: 'LLMAgent' object has no attribute '_build_prompt'
+[2026-02-22 05:19:53,729][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-46' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=AttributeError("'LLMAgent' object has no attribute '_build_prompt'")>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 20, in act_with_trace
+    prompt = self._build_prompt(observation)
+             ^^^^^^^^^^^^^^^^^^
+AttributeError: 'LLMAgent' object has no attribute '_build_prompt'
+[2026-02-22 05:19:53,731][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-49' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=AttributeError("'LLMAgent' object has no attribute '_build_prompt'")>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 20, in act_with_trace
+    prompt = self._build_prompt(observation)
+             ^^^^^^^^^^^^^^^^^^
+AttributeError: 'LLMAgent' object has no attribute '_build_prompt'
+[2026-02-22 05:19:53,732][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-54' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=AttributeError("'LLMAgent' object has no attribute '_build_prompt'")>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 20, in act_with_trace
+    prompt = self._build_prompt(observation)
+             ^^^^^^^^^^^^^^^^^^
+AttributeError: 'LLMAgent' object has no attribute '_build_prompt'
+[2026-02-22 05:19:53,734][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-58' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=AttributeError("'LLMAgent' object has no attribute '_build_prompt'")>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 20, in act_with_trace
+    prompt = self._build_prompt(observation)
+             ^^^^^^^^^^^^^^^^^^
+AttributeError: 'LLMAgent' object has no attribute '_build_prompt'
+[2026-02-22 05:19:53,736][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-56' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=AttributeError("'LLMAgent' object has no attribute '_build_prompt'")>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 20, in act_with_trace
+    prompt = self._build_prompt(observation)
+             ^^^^^^^^^^^^^^^^^^
+AttributeError: 'LLMAgent' object has no attribute '_build_prompt'
+[2026-02-22 05:19:53,737][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-57' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=AttributeError("'LLMAgent' object has no attribute '_build_prompt'")>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 20, in act_with_trace
+    prompt = self._build_prompt(observation)
+             ^^^^^^^^^^^^^^^^^^
+AttributeError: 'LLMAgent' object has no attribute '_build_prompt'
+[2026-02-22 05:19:53,738][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-3' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=AttributeError("'LLMAgent' object has no attribute '_build_prompt'")>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 19, in run_one
+    return await task
+           ^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 287, in run_group
+    return await run_episode(
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 217, in run_episode
+    traces_list = await to_thread_map(act, agent_ids, max_concurrency=max_parallel_agents)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 40, in to_thread_map
+    return list(await tqdm_asyncio.gather(*tasks, leave=False))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 79, in gather
+    res = [await f for f in cls.as_completed(ifs, loop=loop, timeout=timeout,
+           ^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/tasks.py", line 631, in _wait_for_one
+    return f.result()  # May raise f.exception().
+           ^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 20, in act_with_trace
+    prompt = self._build_prompt(observation)
+             ^^^^^^^^^^^^^^^^^^
+AttributeError: 'LLMAgent' object has no attribute '_build_prompt'
+[2026-02-22 05:19:53,742][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-4' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=AttributeError("'LLMAgent' object has no attribute '_build_prompt'")>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 19, in run_one
+    return await task
+           ^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 287, in run_group
+    return await run_episode(
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 217, in run_episode
+    traces_list = await to_thread_map(act, agent_ids, max_concurrency=max_parallel_agents)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 40, in to_thread_map
+    return list(await tqdm_asyncio.gather(*tasks, leave=False))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 79, in gather
+    res = [await f for f in cls.as_completed(ifs, loop=loop, timeout=timeout,
+           ^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/tasks.py", line 631, in _wait_for_one
+    return f.result()  # May raise f.exception().
+           ^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 20, in act_with_trace
+    prompt = self._build_prompt(observation)
+             ^^^^^^^^^^^^^^^^^^
+AttributeError: 'LLMAgent' object has no attribute '_build_prompt'
+[2026-02-22 05:19:53,744][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-29' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=AttributeError("'LLMAgent' object has no attribute '_build_prompt'")>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 20, in act_with_trace
+    prompt = self._build_prompt(observation)
+             ^^^^^^^^^^^^^^^^^^
+AttributeError: 'LLMAgent' object has no attribute '_build_prompt'
+[2026-02-22 05:19:53,745][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-28' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=AttributeError("'LLMAgent' object has no attribute '_build_prompt'")>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 20, in act_with_trace
+    prompt = self._build_prompt(observation)
+             ^^^^^^^^^^^^^^^^^^
+AttributeError: 'LLMAgent' object has no attribute '_build_prompt'
+[2026-02-22 05:19:53,746][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-32' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=AttributeError("'LLMAgent' object has no attribute '_build_prompt'")>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 20, in act_with_trace
+    prompt = self._build_prompt(observation)
+             ^^^^^^^^^^^^^^^^^^
+AttributeError: 'LLMAgent' object has no attribute '_build_prompt'
+[2026-02-22 05:19:53,749][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-34' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=AttributeError("'LLMAgent' object has no attribute '_build_prompt'")>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 20, in act_with_trace
+    prompt = self._build_prompt(observation)
+             ^^^^^^^^^^^^^^^^^^
+AttributeError: 'LLMAgent' object has no attribute '_build_prompt'
+[2026-02-22 05:19:53,750][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-38' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=AttributeError("'LLMAgent' object has no attribute '_build_prompt'")>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 20, in act_with_trace
+    prompt = self._build_prompt(observation)
+             ^^^^^^^^^^^^^^^^^^
+AttributeError: 'LLMAgent' object has no attribute '_build_prompt'
+[2026-02-22 05:19:53,751][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-36' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=AttributeError("'LLMAgent' object has no attribute '_build_prompt'")>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 20, in act_with_trace
+    prompt = self._build_prompt(observation)
+             ^^^^^^^^^^^^^^^^^^
+AttributeError: 'LLMAgent' object has no attribute '_build_prompt'
+[2026-02-22 05:19:53,753][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-5' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=AttributeError("'LLMAgent' object has no attribute '_build_prompt'")>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 19, in run_one
+    return await task
+           ^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 287, in run_group
+    return await run_episode(
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 217, in run_episode
+    traces_list = await to_thread_map(act, agent_ids, max_concurrency=max_parallel_agents)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 40, in to_thread_map
+    return list(await tqdm_asyncio.gather(*tasks, leave=False))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 79, in gather
+    res = [await f for f in cls.as_completed(ifs, loop=loop, timeout=timeout,
+           ^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/tasks.py", line 631, in _wait_for_one
+    return f.result()  # May raise f.exception().
+           ^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 20, in act_with_trace
+    prompt = self._build_prompt(observation)
+             ^^^^^^^^^^^^^^^^^^
+AttributeError: 'LLMAgent' object has no attribute '_build_prompt'
+[2026-02-22 05:19:53,754][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-6' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=AttributeError("'LLMAgent' object has no attribute '_build_prompt'")>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 19, in run_one
+    return await task
+           ^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 287, in run_group
+    return await run_episode(
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 217, in run_episode
+    traces_list = await to_thread_map(act, agent_ids, max_concurrency=max_parallel_agents)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 40, in to_thread_map
+    return list(await tqdm_asyncio.gather(*tasks, leave=False))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 79, in gather
+    res = [await f for f in cls.as_completed(ifs, loop=loop, timeout=timeout,
+           ^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/tasks.py", line 631, in _wait_for_one
+    return f.result()  # May raise f.exception().
+           ^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 20, in act_with_trace
+    prompt = self._build_prompt(observation)
+             ^^^^^^^^^^^^^^^^^^
+AttributeError: 'LLMAgent' object has no attribute '_build_prompt'
+[2026-02-22 05:19:53,757][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-7' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=AttributeError("'LLMAgent' object has no attribute '_build_prompt'")>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 19, in run_one
+    return await task
+           ^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 287, in run_group
+    return await run_episode(
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 217, in run_episode
+    traces_list = await to_thread_map(act, agent_ids, max_concurrency=max_parallel_agents)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 40, in to_thread_map
+    return list(await tqdm_asyncio.gather(*tasks, leave=False))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 79, in gather
+    res = [await f for f in cls.as_completed(ifs, loop=loop, timeout=timeout,
+           ^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/tasks.py", line 631, in _wait_for_one
+    return f.result()  # May raise f.exception().
+           ^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 20, in act_with_trace
+    prompt = self._build_prompt(observation)
+             ^^^^^^^^^^^^^^^^^^
+AttributeError: 'LLMAgent' object has no attribute '_build_prompt'
+[2026-02-22 05:19:53,759][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-8' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=AttributeError("'LLMAgent' object has no attribute '_build_prompt'")>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 19, in run_one
+    return await task
+           ^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 287, in run_group
+    return await run_episode(
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 217, in run_episode
+    traces_list = await to_thread_map(act, agent_ids, max_concurrency=max_parallel_agents)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 40, in to_thread_map
+    return list(await tqdm_asyncio.gather(*tasks, leave=False))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 79, in gather
+    res = [await f for f in cls.as_completed(ifs, loop=loop, timeout=timeout,
+           ^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/tasks.py", line 631, in _wait_for_one
+    return f.result()  # May raise f.exception().
+           ^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 20, in act_with_trace
+    prompt = self._build_prompt(observation)
+             ^^^^^^^^^^^^^^^^^^
+AttributeError: 'LLMAgent' object has no attribute '_build_prompt'
+[2026-02-22 05:19:53,762][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-9' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=AttributeError("'LLMAgent' object has no attribute '_build_prompt'")>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 19, in run_one
+    return await task
+           ^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 287, in run_group
+    return await run_episode(
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 217, in run_episode
+    traces_list = await to_thread_map(act, agent_ids, max_concurrency=max_parallel_agents)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 40, in to_thread_map
+    return list(await tqdm_asyncio.gather(*tasks, leave=False))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 79, in gather
+    res = [await f for f in cls.as_completed(ifs, loop=loop, timeout=timeout,
+           ^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/tasks.py", line 631, in _wait_for_one
+    return f.result()  # May raise f.exception().
+           ^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 20, in act_with_trace
+    prompt = self._build_prompt(observation)
+             ^^^^^^^^^^^^^^^^^^
+AttributeError: 'LLMAgent' object has no attribute '_build_prompt'
+[2026-02-22 05:19:53,763][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-42' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=AttributeError("'LLMAgent' object has no attribute '_build_prompt'")>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 20, in act_with_trace
+    prompt = self._build_prompt(observation)
+             ^^^^^^^^^^^^^^^^^^
+AttributeError: 'LLMAgent' object has no attribute '_build_prompt'
+[2026-02-22 05:19:53,765][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-40' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=AttributeError("'LLMAgent' object has no attribute '_build_prompt'")>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 20, in act_with_trace
+    prompt = self._build_prompt(observation)
+             ^^^^^^^^^^^^^^^^^^
+AttributeError: 'LLMAgent' object has no attribute '_build_prompt'
+[2026-02-22 05:19:53,766][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-44' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=AttributeError("'LLMAgent' object has no attribute '_build_prompt'")>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 20, in act_with_trace
+    prompt = self._build_prompt(observation)
+             ^^^^^^^^^^^^^^^^^^
+AttributeError: 'LLMAgent' object has no attribute '_build_prompt'
+[2026-02-22 05:19:53,768][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-45' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=AttributeError("'LLMAgent' object has no attribute '_build_prompt'")>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 20, in act_with_trace
+    prompt = self._build_prompt(observation)
+             ^^^^^^^^^^^^^^^^^^
+AttributeError: 'LLMAgent' object has no attribute '_build_prompt'
+[2026-02-22 05:19:53,769][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-48' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=AttributeError("'LLMAgent' object has no attribute '_build_prompt'")>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 20, in act_with_trace
+    prompt = self._build_prompt(observation)
+             ^^^^^^^^^^^^^^^^^^
+AttributeError: 'LLMAgent' object has no attribute '_build_prompt'
+[2026-02-22 05:19:53,771][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-50' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=AttributeError("'LLMAgent' object has no attribute '_build_prompt'")>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 20, in act_with_trace
+    prompt = self._build_prompt(observation)
+             ^^^^^^^^^^^^^^^^^^
+AttributeError: 'LLMAgent' object has no attribute '_build_prompt'
+[2026-02-22 05:19:53,773][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-52' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=AttributeError("'LLMAgent' object has no attribute '_build_prompt'")>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 20, in act_with_trace
+    prompt = self._build_prompt(observation)
+             ^^^^^^^^^^^^^^^^^^
+AttributeError: 'LLMAgent' object has no attribute '_build_prompt'
+[2026-02-22 05:19:53,775][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-53' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=AttributeError("'LLMAgent' object has no attribute '_build_prompt'")>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 20, in act_with_trace
+    prompt = self._build_prompt(observation)
+             ^^^^^^^^^^^^^^^^^^
+AttributeError: 'LLMAgent' object has no attribute '_build_prompt'
+[2026-02-22 05:21:05,920][root][INFO] - [05:21:05] Loading input data
+[2026-02-22 05:21:05,925][root][INFO] - [05:21:05] Prepared 25 groups and 100 personas
+[2026-02-22 05:21:05,925][root][INFO] - [05:21:05] Running iteration [life_story_only]
+[2026-02-22 06:07:42,085][root][INFO] - [06:07:42] Running iteration [bfi_only]
+[2026-02-22 06:58:39,633][root][INFO] - [06:58:39] Running iteration [life_story_and_bfi]
+[2026-02-22 07:33:21,436][root][INFO] - [07:33:21] Loading input data
+[2026-02-22 07:33:21,442][root][INFO] - [07:33:21] Prepared 25 groups and 100 personas
+[2026-02-22 07:33:21,442][root][INFO] - [07:33:21] Running iteration [life_story_only]
+[2026-02-22 08:18:36,470][root][INFO] - [08:18:36] Running iteration [bfi_only]
+[2026-02-22 12:26:31,917][root][INFO] - [12:26:31] Loading input data
+[2026-02-22 12:26:31,921][root][INFO] - [12:26:31] Prepared 25 groups and 100 personas
+[2026-02-22 12:26:31,921][root][INFO] - [12:26:31] Running iteration [life_story_only]
+[2026-02-22 12:57:27,178][root][INFO] - [12:57:27] Running iteration [bfi_only]
+[2026-02-22 13:37:19,800][root][INFO] - [13:37:19] Loading input data
+[2026-02-22 13:37:19,805][root][INFO] - [13:37:19] Prepared 25 groups and 100 personas
+[2026-02-22 13:37:19,806][root][INFO] - [13:37:19] Running iteration [life_story_only]
+[2026-02-22 13:45:08,309][root][INFO] - [13:45:08] Loading input data
+[2026-02-22 13:45:08,314][root][INFO] - [13:45:08] Prepared 25 groups and 100 personas
+[2026-02-22 13:45:08,314][root][INFO] - [13:45:08] Running iteration [life_story_only]
+[2026-02-22 14:01:41,917][root][INFO] - [14:01:41] Loading input data
+[2026-02-22 14:01:41,922][root][INFO] - [14:01:41] Prepared 25 groups and 100 personas
+[2026-02-22 14:01:41,923][root][INFO] - [14:01:41] Running iteration [life_story_only]
+[2026-02-22 14:16:00,210][root][INFO] - [14:16:00] Loading input data
+[2026-02-22 14:16:00,215][root][INFO] - [14:16:00] Prepared 25 groups and 100 personas
+[2026-02-22 14:16:00,215][root][INFO] - [14:16:00] Running iteration [life_story_only]
+[2026-02-22 14:38:54,484][root][INFO] - [14:38:54] Loading input data
+[2026-02-22 14:38:54,489][root][INFO] - [14:38:54] Prepared 25 groups and 100 personas
+[2026-02-22 14:38:54,490][root][INFO] - [14:38:54] Running iteration [life_story_only]
+[2026-02-22 14:38:56,677][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-30' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=litellm.BadRequestError: GeminiException BadRequestError - {
+  "error": {
+    "code": 403,
+    "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "SERVICE_DISABLED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com",
+          "consumer": "projects/332782691091",
+          "serviceTitle": "Generative Language API",
+          "containerInfo": "332782691091",
+          "activationUrl": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Google developers console API activation",
+            "url": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+          }
+        ]
+      }
+    ]
+  }
+}
+>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2822, in completion
+    response = client.post(url=url, headers=headers, json=data, logging_obj=logging_obj)  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 1043, in post
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 1025, in post
+    response.raise_for_status()
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '403 Forbidden' for url 'https://generativelanguage.googleapis.com/v1alpha/models/gemini-3-flash-preview:generateContent?key=AIzaSyDqXuYltMEc2IAxj0yhX8pTilFlwgLgkaY'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/main.py", line 3338, in completion
+    response = vertex_chat_completion.completion(  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2826, in completion
+    raise VertexAIError(
+litellm.llms.vertex_ai.common_utils.VertexAIError: {
+  "error": {
+    "code": 403,
+    "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "SERVICE_DISABLED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com",
+          "consumer": "projects/332782691091",
+          "serviceTitle": "Generative Language API",
+          "containerInfo": "332782691091",
+          "activationUrl": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Google developers console API activation",
+            "url": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+          }
+        ]
+      }
+    ]
+  }
+}
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 36, in act_with_trace
+    response = call_completion(payload)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 65, in call_completion
+    return litellm.completion(**payload)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/utils.py", line 1748, in wrapper
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/utils.py", line 1569, in wrapper
+    result = original_function(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/main.py", line 4305, in completion
+    raise exception_type(
+          ^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2398, in exception_type
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 1321, in exception_type
+    raise BadRequestError(
+litellm.exceptions.BadRequestError: litellm.BadRequestError: GeminiException BadRequestError - {
+  "error": {
+    "code": 403,
+    "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "SERVICE_DISABLED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com",
+          "consumer": "projects/332782691091",
+          "serviceTitle": "Generative Language API",
+          "containerInfo": "332782691091",
+          "activationUrl": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Google developers console API activation",
+            "url": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+          }
+        ]
+      }
+    ]
+  }
+}
+
+[2026-02-22 14:38:56,684][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-33' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=litellm.BadRequestError: GeminiException BadRequestError - {
+  "error": {
+    "code": 403,
+    "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "SERVICE_DISABLED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com",
+          "serviceTitle": "Generative Language API",
+          "containerInfo": "332782691091",
+          "activationUrl": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091",
+          "consumer": "projects/332782691091"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Google developers console API activation",
+            "url": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+          }
+        ]
+      }
+    ]
+  }
+}
+>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2822, in completion
+    response = client.post(url=url, headers=headers, json=data, logging_obj=logging_obj)  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 1043, in post
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 1025, in post
+    response.raise_for_status()
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '403 Forbidden' for url 'https://generativelanguage.googleapis.com/v1alpha/models/gemini-3-flash-preview:generateContent?key=AIzaSyDqXuYltMEc2IAxj0yhX8pTilFlwgLgkaY'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/main.py", line 3338, in completion
+    response = vertex_chat_completion.completion(  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2826, in completion
+    raise VertexAIError(
+litellm.llms.vertex_ai.common_utils.VertexAIError: {
+  "error": {
+    "code": 403,
+    "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "SERVICE_DISABLED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com",
+          "serviceTitle": "Generative Language API",
+          "containerInfo": "332782691091",
+          "activationUrl": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091",
+          "consumer": "projects/332782691091"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Google developers console API activation",
+            "url": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+          }
+        ]
+      }
+    ]
+  }
+}
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 36, in act_with_trace
+    response = call_completion(payload)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 65, in call_completion
+    return litellm.completion(**payload)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/utils.py", line 1748, in wrapper
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/utils.py", line 1569, in wrapper
+    result = original_function(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/main.py", line 4305, in completion
+    raise exception_type(
+          ^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2398, in exception_type
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 1321, in exception_type
+    raise BadRequestError(
+litellm.exceptions.BadRequestError: litellm.BadRequestError: GeminiException BadRequestError - {
+  "error": {
+    "code": 403,
+    "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "SERVICE_DISABLED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com",
+          "serviceTitle": "Generative Language API",
+          "containerInfo": "332782691091",
+          "activationUrl": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091",
+          "consumer": "projects/332782691091"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Google developers console API activation",
+            "url": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+          }
+        ]
+      }
+    ]
+  }
+}
+
+[2026-02-22 14:38:56,693][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-37' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=litellm.BadRequestError: GeminiException BadRequestError - {
+  "error": {
+    "code": 403,
+    "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "SERVICE_DISABLED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "containerInfo": "332782691091",
+          "serviceTitle": "Generative Language API",
+          "activationUrl": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091",
+          "consumer": "projects/332782691091",
+          "service": "generativelanguage.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Google developers console API activation",
+            "url": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+          }
+        ]
+      }
+    ]
+  }
+}
+>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2822, in completion
+    response = client.post(url=url, headers=headers, json=data, logging_obj=logging_obj)  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 1043, in post
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 1025, in post
+    response.raise_for_status()
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '403 Forbidden' for url 'https://generativelanguage.googleapis.com/v1alpha/models/gemini-3-flash-preview:generateContent?key=AIzaSyDqXuYltMEc2IAxj0yhX8pTilFlwgLgkaY'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/main.py", line 3338, in completion
+    response = vertex_chat_completion.completion(  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2826, in completion
+    raise VertexAIError(
+litellm.llms.vertex_ai.common_utils.VertexAIError: {
+  "error": {
+    "code": 403,
+    "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "SERVICE_DISABLED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "containerInfo": "332782691091",
+          "serviceTitle": "Generative Language API",
+          "activationUrl": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091",
+          "consumer": "projects/332782691091",
+          "service": "generativelanguage.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Google developers console API activation",
+            "url": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+          }
+        ]
+      }
+    ]
+  }
+}
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 36, in act_with_trace
+    response = call_completion(payload)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 65, in call_completion
+    return litellm.completion(**payload)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/utils.py", line 1748, in wrapper
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/utils.py", line 1569, in wrapper
+    result = original_function(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/main.py", line 4305, in completion
+    raise exception_type(
+          ^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2398, in exception_type
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 1321, in exception_type
+    raise BadRequestError(
+litellm.exceptions.BadRequestError: litellm.BadRequestError: GeminiException BadRequestError - {
+  "error": {
+    "code": 403,
+    "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "SERVICE_DISABLED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "containerInfo": "332782691091",
+          "serviceTitle": "Generative Language API",
+          "activationUrl": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091",
+          "consumer": "projects/332782691091",
+          "service": "generativelanguage.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Google developers console API activation",
+            "url": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+          }
+        ]
+      }
+    ]
+  }
+}
+
+[2026-02-22 14:38:56,702][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-36' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=litellm.BadRequestError: GeminiException BadRequestError - {
+  "error": {
+    "code": 403,
+    "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "SERVICE_DISABLED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "serviceTitle": "Generative Language API",
+          "containerInfo": "332782691091",
+          "service": "generativelanguage.googleapis.com",
+          "consumer": "projects/332782691091",
+          "activationUrl": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Google developers console API activation",
+            "url": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+          }
+        ]
+      }
+    ]
+  }
+}
+>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2822, in completion
+    response = client.post(url=url, headers=headers, json=data, logging_obj=logging_obj)  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 1043, in post
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 1025, in post
+    response.raise_for_status()
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '403 Forbidden' for url 'https://generativelanguage.googleapis.com/v1alpha/models/gemini-3-flash-preview:generateContent?key=AIzaSyDqXuYltMEc2IAxj0yhX8pTilFlwgLgkaY'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/main.py", line 3338, in completion
+    response = vertex_chat_completion.completion(  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2826, in completion
+    raise VertexAIError(
+litellm.llms.vertex_ai.common_utils.VertexAIError: {
+  "error": {
+    "code": 403,
+    "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "SERVICE_DISABLED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "serviceTitle": "Generative Language API",
+          "containerInfo": "332782691091",
+          "service": "generativelanguage.googleapis.com",
+          "consumer": "projects/332782691091",
+          "activationUrl": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Google developers console API activation",
+            "url": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+          }
+        ]
+      }
+    ]
+  }
+}
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 36, in act_with_trace
+    response = call_completion(payload)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 65, in call_completion
+    return litellm.completion(**payload)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/utils.py", line 1748, in wrapper
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/utils.py", line 1569, in wrapper
+    result = original_function(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/main.py", line 4305, in completion
+    raise exception_type(
+          ^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2398, in exception_type
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 1321, in exception_type
+    raise BadRequestError(
+litellm.exceptions.BadRequestError: litellm.BadRequestError: GeminiException BadRequestError - {
+  "error": {
+    "code": 403,
+    "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "SERVICE_DISABLED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "serviceTitle": "Generative Language API",
+          "containerInfo": "332782691091",
+          "service": "generativelanguage.googleapis.com",
+          "consumer": "projects/332782691091",
+          "activationUrl": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Google developers console API activation",
+            "url": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+          }
+        ]
+      }
+    ]
+  }
+}
+
+[2026-02-22 14:38:56,712][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-38' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=litellm.BadRequestError: GeminiException BadRequestError - {
+  "error": {
+    "code": 403,
+    "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "SERVICE_DISABLED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com",
+          "serviceTitle": "Generative Language API",
+          "containerInfo": "332782691091",
+          "consumer": "projects/332782691091",
+          "activationUrl": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Google developers console API activation",
+            "url": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+          }
+        ]
+      }
+    ]
+  }
+}
+>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2822, in completion
+    response = client.post(url=url, headers=headers, json=data, logging_obj=logging_obj)  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 1043, in post
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 1025, in post
+    response.raise_for_status()
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '403 Forbidden' for url 'https://generativelanguage.googleapis.com/v1alpha/models/gemini-3-flash-preview:generateContent?key=AIzaSyDqXuYltMEc2IAxj0yhX8pTilFlwgLgkaY'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/main.py", line 3338, in completion
+    response = vertex_chat_completion.completion(  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2826, in completion
+    raise VertexAIError(
+litellm.llms.vertex_ai.common_utils.VertexAIError: {
+  "error": {
+    "code": 403,
+    "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "SERVICE_DISABLED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com",
+          "serviceTitle": "Generative Language API",
+          "containerInfo": "332782691091",
+          "consumer": "projects/332782691091",
+          "activationUrl": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Google developers console API activation",
+            "url": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+          }
+        ]
+      }
+    ]
+  }
+}
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 36, in act_with_trace
+    response = call_completion(payload)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 65, in call_completion
+    return litellm.completion(**payload)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/utils.py", line 1748, in wrapper
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/utils.py", line 1569, in wrapper
+    result = original_function(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/main.py", line 4305, in completion
+    raise exception_type(
+          ^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2398, in exception_type
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 1321, in exception_type
+    raise BadRequestError(
+litellm.exceptions.BadRequestError: litellm.BadRequestError: GeminiException BadRequestError - {
+  "error": {
+    "code": 403,
+    "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "SERVICE_DISABLED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com",
+          "serviceTitle": "Generative Language API",
+          "containerInfo": "332782691091",
+          "consumer": "projects/332782691091",
+          "activationUrl": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Google developers console API activation",
+            "url": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+          }
+        ]
+      }
+    ]
+  }
+}
+
+[2026-02-22 14:38:56,726][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-4' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=litellm.BadRequestError: GeminiException BadRequestError - {
+  "error": {
+    "code": 403,
+    "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "SERVICE_DISABLED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com",
+          "consumer": "projects/332782691091",
+          "containerInfo": "332782691091",
+          "serviceTitle": "Generative Language API",
+          "activationUrl": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Google developers console API activation",
+            "url": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+          }
+        ]
+      }
+    ]
+  }
+}
+>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2822, in completion
+    response = client.post(url=url, headers=headers, json=data, logging_obj=logging_obj)  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 1043, in post
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 1025, in post
+    response.raise_for_status()
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '403 Forbidden' for url 'https://generativelanguage.googleapis.com/v1alpha/models/gemini-3-flash-preview:generateContent?key=AIzaSyDqXuYltMEc2IAxj0yhX8pTilFlwgLgkaY'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/main.py", line 3338, in completion
+    response = vertex_chat_completion.completion(  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2826, in completion
+    raise VertexAIError(
+litellm.llms.vertex_ai.common_utils.VertexAIError: {
+  "error": {
+    "code": 403,
+    "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "SERVICE_DISABLED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com",
+          "consumer": "projects/332782691091",
+          "containerInfo": "332782691091",
+          "serviceTitle": "Generative Language API",
+          "activationUrl": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Google developers console API activation",
+            "url": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+          }
+        ]
+      }
+    ]
+  }
+}
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 19, in run_one
+    return await task
+           ^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 287, in run_group
+    return await run_episode(
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 217, in run_episode
+    traces_list = await to_thread_map(act, agent_ids, max_concurrency=max_parallel_agents)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 40, in to_thread_map
+    return list(await tqdm_asyncio.gather(*tasks, leave=False))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 79, in gather
+    res = [await f for f in cls.as_completed(ifs, loop=loop, timeout=timeout,
+           ^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/tasks.py", line 631, in _wait_for_one
+    return f.result()  # May raise f.exception().
+           ^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 36, in act_with_trace
+    response = call_completion(payload)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 65, in call_completion
+    return litellm.completion(**payload)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/utils.py", line 1748, in wrapper
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/utils.py", line 1569, in wrapper
+    result = original_function(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/main.py", line 4305, in completion
+    raise exception_type(
+          ^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2398, in exception_type
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 1321, in exception_type
+    raise BadRequestError(
+litellm.exceptions.BadRequestError: litellm.BadRequestError: GeminiException BadRequestError - {
+  "error": {
+    "code": 403,
+    "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "SERVICE_DISABLED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com",
+          "consumer": "projects/332782691091",
+          "containerInfo": "332782691091",
+          "serviceTitle": "Generative Language API",
+          "activationUrl": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Google developers console API activation",
+            "url": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+          }
+        ]
+      }
+    ]
+  }
+}
+
+[2026-02-22 14:38:56,735][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-27' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=litellm.BadRequestError: GeminiException BadRequestError - {
+  "error": {
+    "code": 403,
+    "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "SERVICE_DISABLED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com",
+          "consumer": "projects/332782691091",
+          "serviceTitle": "Generative Language API",
+          "containerInfo": "332782691091",
+          "activationUrl": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Google developers console API activation",
+            "url": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+          }
+        ]
+      }
+    ]
+  }
+}
+>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2822, in completion
+    response = client.post(url=url, headers=headers, json=data, logging_obj=logging_obj)  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 1043, in post
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 1025, in post
+    response.raise_for_status()
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '403 Forbidden' for url 'https://generativelanguage.googleapis.com/v1alpha/models/gemini-3-flash-preview:generateContent?key=AIzaSyDqXuYltMEc2IAxj0yhX8pTilFlwgLgkaY'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/main.py", line 3338, in completion
+    response = vertex_chat_completion.completion(  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2826, in completion
+    raise VertexAIError(
+litellm.llms.vertex_ai.common_utils.VertexAIError: {
+  "error": {
+    "code": 403,
+    "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "SERVICE_DISABLED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com",
+          "consumer": "projects/332782691091",
+          "serviceTitle": "Generative Language API",
+          "containerInfo": "332782691091",
+          "activationUrl": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Google developers console API activation",
+            "url": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+          }
+        ]
+      }
+    ]
+  }
+}
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 36, in act_with_trace
+    response = call_completion(payload)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 65, in call_completion
+    return litellm.completion(**payload)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/utils.py", line 1748, in wrapper
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/utils.py", line 1569, in wrapper
+    result = original_function(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/main.py", line 4305, in completion
+    raise exception_type(
+          ^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2398, in exception_type
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 1321, in exception_type
+    raise BadRequestError(
+litellm.exceptions.BadRequestError: litellm.BadRequestError: GeminiException BadRequestError - {
+  "error": {
+    "code": 403,
+    "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "SERVICE_DISABLED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com",
+          "consumer": "projects/332782691091",
+          "serviceTitle": "Generative Language API",
+          "containerInfo": "332782691091",
+          "activationUrl": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Google developers console API activation",
+            "url": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+          }
+        ]
+      }
+    ]
+  }
+}
+
+[2026-02-22 14:38:56,743][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-29' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=litellm.BadRequestError: GeminiException BadRequestError - {
+  "error": {
+    "code": 403,
+    "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "SERVICE_DISABLED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "consumer": "projects/332782691091",
+          "containerInfo": "332782691091",
+          "activationUrl": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091",
+          "serviceTitle": "Generative Language API",
+          "service": "generativelanguage.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Google developers console API activation",
+            "url": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+          }
+        ]
+      }
+    ]
+  }
+}
+>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2822, in completion
+    response = client.post(url=url, headers=headers, json=data, logging_obj=logging_obj)  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 1043, in post
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 1025, in post
+    response.raise_for_status()
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '403 Forbidden' for url 'https://generativelanguage.googleapis.com/v1alpha/models/gemini-3-flash-preview:generateContent?key=AIzaSyDqXuYltMEc2IAxj0yhX8pTilFlwgLgkaY'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/main.py", line 3338, in completion
+    response = vertex_chat_completion.completion(  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2826, in completion
+    raise VertexAIError(
+litellm.llms.vertex_ai.common_utils.VertexAIError: {
+  "error": {
+    "code": 403,
+    "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "SERVICE_DISABLED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "consumer": "projects/332782691091",
+          "containerInfo": "332782691091",
+          "activationUrl": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091",
+          "serviceTitle": "Generative Language API",
+          "service": "generativelanguage.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Google developers console API activation",
+            "url": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+          }
+        ]
+      }
+    ]
+  }
+}
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 36, in act_with_trace
+    response = call_completion(payload)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 65, in call_completion
+    return litellm.completion(**payload)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/utils.py", line 1748, in wrapper
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/utils.py", line 1569, in wrapper
+    result = original_function(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/main.py", line 4305, in completion
+    raise exception_type(
+          ^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2398, in exception_type
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 1321, in exception_type
+    raise BadRequestError(
+litellm.exceptions.BadRequestError: litellm.BadRequestError: GeminiException BadRequestError - {
+  "error": {
+    "code": 403,
+    "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "SERVICE_DISABLED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "consumer": "projects/332782691091",
+          "containerInfo": "332782691091",
+          "activationUrl": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091",
+          "serviceTitle": "Generative Language API",
+          "service": "generativelanguage.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Google developers console API activation",
+            "url": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+          }
+        ]
+      }
+    ]
+  }
+}
+
+[2026-02-22 14:38:56,751][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-28' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=litellm.BadRequestError: GeminiException BadRequestError - {
+  "error": {
+    "code": 403,
+    "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "SERVICE_DISABLED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "containerInfo": "332782691091",
+          "service": "generativelanguage.googleapis.com",
+          "serviceTitle": "Generative Language API",
+          "activationUrl": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091",
+          "consumer": "projects/332782691091"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Google developers console API activation",
+            "url": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+          }
+        ]
+      }
+    ]
+  }
+}
+>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2822, in completion
+    response = client.post(url=url, headers=headers, json=data, logging_obj=logging_obj)  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 1043, in post
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 1025, in post
+    response.raise_for_status()
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '403 Forbidden' for url 'https://generativelanguage.googleapis.com/v1alpha/models/gemini-3-flash-preview:generateContent?key=AIzaSyDqXuYltMEc2IAxj0yhX8pTilFlwgLgkaY'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/main.py", line 3338, in completion
+    response = vertex_chat_completion.completion(  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2826, in completion
+    raise VertexAIError(
+litellm.llms.vertex_ai.common_utils.VertexAIError: {
+  "error": {
+    "code": 403,
+    "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "SERVICE_DISABLED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "containerInfo": "332782691091",
+          "service": "generativelanguage.googleapis.com",
+          "serviceTitle": "Generative Language API",
+          "activationUrl": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091",
+          "consumer": "projects/332782691091"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Google developers console API activation",
+            "url": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+          }
+        ]
+      }
+    ]
+  }
+}
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 36, in act_with_trace
+    response = call_completion(payload)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 65, in call_completion
+    return litellm.completion(**payload)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/utils.py", line 1748, in wrapper
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/utils.py", line 1569, in wrapper
+    result = original_function(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/main.py", line 4305, in completion
+    raise exception_type(
+          ^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2398, in exception_type
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 1321, in exception_type
+    raise BadRequestError(
+litellm.exceptions.BadRequestError: litellm.BadRequestError: GeminiException BadRequestError - {
+  "error": {
+    "code": 403,
+    "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "SERVICE_DISABLED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "containerInfo": "332782691091",
+          "service": "generativelanguage.googleapis.com",
+          "serviceTitle": "Generative Language API",
+          "activationUrl": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091",
+          "consumer": "projects/332782691091"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Google developers console API activation",
+            "url": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+          }
+        ]
+      }
+    ]
+  }
+}
+
+[2026-02-22 14:38:56,759][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-32' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=litellm.BadRequestError: GeminiException BadRequestError - {
+  "error": {
+    "code": 403,
+    "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "SERVICE_DISABLED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com",
+          "activationUrl": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091",
+          "consumer": "projects/332782691091",
+          "serviceTitle": "Generative Language API",
+          "containerInfo": "332782691091"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Google developers console API activation",
+            "url": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+          }
+        ]
+      }
+    ]
+  }
+}
+>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2822, in completion
+    response = client.post(url=url, headers=headers, json=data, logging_obj=logging_obj)  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 1043, in post
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 1025, in post
+    response.raise_for_status()
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '403 Forbidden' for url 'https://generativelanguage.googleapis.com/v1alpha/models/gemini-3-flash-preview:generateContent?key=AIzaSyDqXuYltMEc2IAxj0yhX8pTilFlwgLgkaY'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/main.py", line 3338, in completion
+    response = vertex_chat_completion.completion(  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2826, in completion
+    raise VertexAIError(
+litellm.llms.vertex_ai.common_utils.VertexAIError: {
+  "error": {
+    "code": 403,
+    "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "SERVICE_DISABLED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com",
+          "activationUrl": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091",
+          "consumer": "projects/332782691091",
+          "serviceTitle": "Generative Language API",
+          "containerInfo": "332782691091"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Google developers console API activation",
+            "url": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+          }
+        ]
+      }
+    ]
+  }
+}
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 36, in act_with_trace
+    response = call_completion(payload)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 65, in call_completion
+    return litellm.completion(**payload)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/utils.py", line 1748, in wrapper
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/utils.py", line 1569, in wrapper
+    result = original_function(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/main.py", line 4305, in completion
+    raise exception_type(
+          ^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2398, in exception_type
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 1321, in exception_type
+    raise BadRequestError(
+litellm.exceptions.BadRequestError: litellm.BadRequestError: GeminiException BadRequestError - {
+  "error": {
+    "code": 403,
+    "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "SERVICE_DISABLED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com",
+          "activationUrl": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091",
+          "consumer": "projects/332782691091",
+          "serviceTitle": "Generative Language API",
+          "containerInfo": "332782691091"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Google developers console API activation",
+            "url": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+          }
+        ]
+      }
+    ]
+  }
+}
+
+[2026-02-22 14:38:56,767][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-34' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=litellm.BadRequestError: GeminiException BadRequestError - {
+  "error": {
+    "code": 403,
+    "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "SERVICE_DISABLED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "consumer": "projects/332782691091",
+          "service": "generativelanguage.googleapis.com",
+          "containerInfo": "332782691091",
+          "serviceTitle": "Generative Language API",
+          "activationUrl": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Google developers console API activation",
+            "url": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+          }
+        ]
+      }
+    ]
+  }
+}
+>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2822, in completion
+    response = client.post(url=url, headers=headers, json=data, logging_obj=logging_obj)  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 1043, in post
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 1025, in post
+    response.raise_for_status()
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '403 Forbidden' for url 'https://generativelanguage.googleapis.com/v1alpha/models/gemini-3-flash-preview:generateContent?key=AIzaSyDqXuYltMEc2IAxj0yhX8pTilFlwgLgkaY'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/main.py", line 3338, in completion
+    response = vertex_chat_completion.completion(  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2826, in completion
+    raise VertexAIError(
+litellm.llms.vertex_ai.common_utils.VertexAIError: {
+  "error": {
+    "code": 403,
+    "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "SERVICE_DISABLED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "consumer": "projects/332782691091",
+          "service": "generativelanguage.googleapis.com",
+          "containerInfo": "332782691091",
+          "serviceTitle": "Generative Language API",
+          "activationUrl": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Google developers console API activation",
+            "url": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+          }
+        ]
+      }
+    ]
+  }
+}
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 36, in act_with_trace
+    response = call_completion(payload)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 65, in call_completion
+    return litellm.completion(**payload)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/utils.py", line 1748, in wrapper
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/utils.py", line 1569, in wrapper
+    result = original_function(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/main.py", line 4305, in completion
+    raise exception_type(
+          ^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2398, in exception_type
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 1321, in exception_type
+    raise BadRequestError(
+litellm.exceptions.BadRequestError: litellm.BadRequestError: GeminiException BadRequestError - {
+  "error": {
+    "code": 403,
+    "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "SERVICE_DISABLED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "consumer": "projects/332782691091",
+          "service": "generativelanguage.googleapis.com",
+          "containerInfo": "332782691091",
+          "serviceTitle": "Generative Language API",
+          "activationUrl": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Google developers console API activation",
+            "url": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+          }
+        ]
+      }
+    ]
+  }
+}
+
+[2026-02-22 14:41:08,694][root][INFO] - [14:41:08] Loading input data
+[2026-02-22 14:41:08,700][root][INFO] - [14:41:08] Prepared 25 groups and 100 personas
+[2026-02-22 14:41:08,701][root][INFO] - [14:41:08] Running iteration [life_story_only]
+[2026-02-22 14:41:11,674][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-35' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=litellm.BadRequestError: GeminiException BadRequestError - {
+  "error": {
+    "code": 403,
+    "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "SERVICE_DISABLED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com",
+          "serviceTitle": "Generative Language API",
+          "containerInfo": "332782691091",
+          "activationUrl": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091",
+          "consumer": "projects/332782691091"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Google developers console API activation",
+            "url": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+          }
+        ]
+      }
+    ]
+  }
+}
+>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2822, in completion
+    response = client.post(url=url, headers=headers, json=data, logging_obj=logging_obj)  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 1043, in post
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 1025, in post
+    response.raise_for_status()
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '403 Forbidden' for url 'https://generativelanguage.googleapis.com/v1alpha/models/gemini-3-flash-preview:generateContent?key=AIzaSyDqXuYltMEc2IAxj0yhX8pTilFlwgLgkaY'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/main.py", line 3338, in completion
+    response = vertex_chat_completion.completion(  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2826, in completion
+    raise VertexAIError(
+litellm.llms.vertex_ai.common_utils.VertexAIError: {
+  "error": {
+    "code": 403,
+    "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "SERVICE_DISABLED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com",
+          "serviceTitle": "Generative Language API",
+          "containerInfo": "332782691091",
+          "activationUrl": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091",
+          "consumer": "projects/332782691091"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Google developers console API activation",
+            "url": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+          }
+        ]
+      }
+    ]
+  }
+}
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 36, in act_with_trace
+    response = call_completion(payload)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 65, in call_completion
+    return litellm.completion(**payload)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/utils.py", line 1748, in wrapper
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/utils.py", line 1569, in wrapper
+    result = original_function(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/main.py", line 4305, in completion
+    raise exception_type(
+          ^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2398, in exception_type
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 1321, in exception_type
+    raise BadRequestError(
+litellm.exceptions.BadRequestError: litellm.BadRequestError: GeminiException BadRequestError - {
+  "error": {
+    "code": 403,
+    "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "SERVICE_DISABLED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com",
+          "serviceTitle": "Generative Language API",
+          "containerInfo": "332782691091",
+          "activationUrl": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091",
+          "consumer": "projects/332782691091"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Google developers console API activation",
+            "url": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+          }
+        ]
+      }
+    ]
+  }
+}
+
+[2026-02-22 14:41:11,681][asyncio][ERROR] - Task exception was never retrieved
+future: <Task finished name='Task-4' coro=<tqdm_asyncio.gather.<locals>.wrap_awaitable() done, defined at /opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py:75> exception=litellm.BadRequestError: GeminiException BadRequestError - {
+  "error": {
+    "code": 403,
+    "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "SERVICE_DISABLED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "serviceTitle": "Generative Language API",
+          "service": "generativelanguage.googleapis.com",
+          "containerInfo": "332782691091",
+          "consumer": "projects/332782691091",
+          "activationUrl": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Google developers console API activation",
+            "url": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+          }
+        ]
+      }
+    ]
+  }
+}
+>
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2822, in completion
+    response = client.post(url=url, headers=headers, json=data, logging_obj=logging_obj)  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 1043, in post
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/custom_httpx/http_handler.py", line 1025, in post
+    response.raise_for_status()
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '403 Forbidden' for url 'https://generativelanguage.googleapis.com/v1alpha/models/gemini-3-flash-preview:generateContent?key=AIzaSyDqXuYltMEc2IAxj0yhX8pTilFlwgLgkaY'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/main.py", line 3338, in completion
+    response = vertex_chat_completion.completion(  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2826, in completion
+    raise VertexAIError(
+litellm.llms.vertex_ai.common_utils.VertexAIError: {
+  "error": {
+    "code": 403,
+    "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "SERVICE_DISABLED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "serviceTitle": "Generative Language API",
+          "service": "generativelanguage.googleapis.com",
+          "containerInfo": "332782691091",
+          "consumer": "projects/332782691091",
+          "activationUrl": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Google developers console API activation",
+            "url": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+          }
+        ]
+      }
+    ]
+  }
+}
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 19, in run_one
+    return await task
+           ^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 287, in run_group
+    return await run_episode(
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 217, in run_episode
+    traces_list = await to_thread_map(act, agent_ids, max_concurrency=max_parallel_agents)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 40, in to_thread_map
+    return list(await tqdm_asyncio.gather(*tasks, leave=False))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 79, in gather
+    res = [await f for f in cls.as_completed(ifs, loop=loop, timeout=timeout,
+           ^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/tasks.py", line 631, in _wait_for_one
+    return f.result()  # May raise f.exception().
+           ^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/tqdm/asyncio.py", line 76, in wrap_awaitable
+    return i, await f
+              ^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/utils/parallel.py", line 37, in run_item
+    return await asyncio.to_thread(func, item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/run_experiments.py", line 215, in act
+    return agents[agent_id].act_with_trace(observations[agent_id])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 36, in act_with_trace
+    response = call_completion(payload)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user_1/Desktop/agents-pset-2-code/agents/llm_agent.py", line 65, in call_completion
+    return litellm.completion(**payload)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/utils.py", line 1748, in wrapper
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/utils.py", line 1569, in wrapper
+    result = original_function(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/main.py", line 4305, in completion
+    raise exception_type(
+          ^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2398, in exception_type
+    raise e
+  File "/opt/anaconda3/envs/pset2/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 1321, in exception_type
+    raise BadRequestError(
+litellm.exceptions.BadRequestError: litellm.BadRequestError: GeminiException BadRequestError - {
+  "error": {
+    "code": 403,
+    "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "SERVICE_DISABLED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "serviceTitle": "Generative Language API",
+          "service": "generativelanguage.googleapis.com",
+          "containerInfo": "332782691091",
+          "consumer": "projects/332782691091",
+          "activationUrl": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Generative Language API has not been used in project 332782691091 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Google developers console API activation",
+            "url": "https://console.developers.google.com/apis/api/generativelanguage.googleapis.com/overview?project=332782691091"
+          }
+        ]
+      }
+    ]
+  }
+}
+
+[2026-02-22 14:41:44,814][root][INFO] - [14:41:44] Loading input data
+[2026-02-22 14:41:44,818][root][INFO] - [14:41:44] Prepared 25 groups and 100 personas
+[2026-02-22 14:41:44,818][root][INFO] - [14:41:44] Running iteration [life_story_only]
+[2026-02-22 14:43:35,137][root][INFO] - [14:43:35] Loading input data
+[2026-02-22 14:43:35,142][root][INFO] - [14:43:35] Prepared 25 groups and 100 personas
+[2026-02-22 14:43:35,142][root][INFO] - [14:43:35] Running iteration [life_story_only]
+[2026-02-22 14:53:59,969][root][INFO] - [14:53:59] Loading input data
+[2026-02-22 14:53:59,975][root][INFO] - [14:53:59] Prepared 25 groups and 100 personas
+[2026-02-22 14:53:59,975][root][INFO] - [14:53:59] Running iteration [life_story_only]
+[2026-02-22 15:09:23,846][root][INFO] - [15:09:23] Running iteration [bfi_only]
+[2026-02-22 15:27:36,978][root][INFO] - [15:27:36] Running iteration [life_story_and_bfi]
+[2026-02-22 15:44:22,186][root][INFO] - [15:44:22] Collected 1050 step records and 4200 dialogue records
+[2026-02-22 15:44:23,372][root][INFO] - [15:44:23] Wrote simulation manifest to /Users/user_1/Desktop/agents-pset-2-code/outputs/results/simulation_manifest.json

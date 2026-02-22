@@ -1,0 +1,25 @@
+{
+  "metadata": {
+    "n_personas": 100,
+    "n_groups": 25,
+    "group_size": 4,
+    "seed": 42,
+    "model": "gemini/gemini-3-flash-preview",
+    "context_conditions": [
+      "life_story_only",
+      "bfi_only",
+      "life_story_and_bfi"
+    ],
+    "scenarios": [
+      "public_goods",
+      "negotiation",
+      "collaboration"
+    ]
+  },
+  "artifacts": {
+    "step_records_jsonl": "/Users/user_1/Desktop/agents-pset-2-code/outputs/results/simulation/step_records.jsonl",
+    "dialogue_records_jsonl": "/Users/user_1/Desktop/agents-pset-2-code/outputs/results/simulation/dialogue_records.jsonl",
+    "simulation_steps_csv": "/Users/user_1/Desktop/agents-pset-2-code/outputs/results/tables/simulation_steps.csv",
+    "dialogue_log_csv": "/Users/user_1/Desktop/agents-pset-2-code/outputs/results/tables/dialogue_log.csv"
+  }
+}
