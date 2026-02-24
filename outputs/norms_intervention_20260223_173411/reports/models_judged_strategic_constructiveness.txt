@@ -1,0 +1,134 @@
+MODEL 1: Agreeableness Only
+FORMULA: judged_strategic_constructiveness ~ trait_A + C(scenario) + C(context_condition) + round + C(scenario):round + C(scenario):C(context_condition)
+                                    OLS Regression Results                                   
+=============================================================================================
+Dep. Variable:     judged_strategic_constructiveness   R-squared:                       0.068
+Model:                                           OLS   Adj. R-squared:                  0.066
+Method:                                Least Squares   F-statistic:                     6.066
+Date:                               Mon, 23 Feb 2026   Prob (F-statistic):           2.88e-07
+Time:                                       19:31:46   Log-Likelihood:                -924.76
+No. Observations:                               4200   AIC:                             1876.
+Df Residuals:                                   4187   BIC:                             1958.
+Df Model:                                         12                                         
+Covariance Type:                             cluster                                         
+==========================================================================================================================================
+                                                                             coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------------------------------------------------------------------
+Intercept                                                                  1.0413      0.054     19.312      0.000       0.936       1.147
+C(scenario)[T.negotiation]                                                 0.1164      0.055      2.126      0.034       0.009       0.224
+C(scenario)[T.public_goods]                                                0.1848      0.049      3.779      0.000       0.089       0.281
+C(context_condition)[T.life_story_and_bfi]                                 0.0404      0.055      0.735      0.462      -0.067       0.148
+C(context_condition)[T.life_story_only]                                    0.1140      0.048      2.365      0.018       0.020       0.208
+C(scenario)[T.negotiation]:C(context_condition)[T.life_story_and_bfi]     -0.0037      0.057     -0.064      0.949      -0.116       0.108
+C(scenario)[T.public_goods]:C(context_condition)[T.life_story_and_bfi]    -0.0061      0.054     -0.114      0.909      -0.111       0.099
+C(scenario)[T.negotiation]:C(context_condition)[T.life_story_only]      6.894e-15      0.052   1.33e-13      1.000      -0.102       0.102
+C(scenario)[T.public_goods]:C(context_condition)[T.life_story_only]       -0.0821      0.046     -1.793      0.073      -0.172       0.008
+trait_A                                                                    0.0383      0.006      6.127      0.000       0.026       0.051
+round                                                                      0.0309      0.010      3.140      0.002       0.012       0.050
+C(scenario)[T.negotiation]:round                                          -0.0392      0.014     -2.727      0.006      -0.067      -0.011
+C(scenario)[T.public_goods]:round                                         -0.0221      0.010     -2.276      0.023      -0.041      -0.003
+==============================================================================
+Omnibus:                     3248.448   Durbin-Watson:                   1.930
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):            43891.165
+Skew:                          -3.812   Prob(JB):                         0.00
+Kurtosis:                      16.881   Cond. No.                         53.2
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (cluster)
+
+MODEL 2: BFI Only
+FORMULA: judged_strategic_constructiveness ~ (trait_O + trait_C + trait_E + trait_A + trait_N) + C(scenario) + C(context_condition) + round + C(scenario):round + C(scenario):C(context_condition)
+                                    OLS Regression Results                                   
+=============================================================================================
+Dep. Variable:     judged_strategic_constructiveness   R-squared:                       0.092
+Model:                                           OLS   Adj. R-squared:                  0.089
+Method:                                Least Squares   F-statistic:                     5.159
+Date:                               Mon, 23 Feb 2026   Prob (F-statistic):           4.72e-07
+Time:                                       19:31:47   Log-Likelihood:                -870.10
+No. Observations:                               4200   AIC:                             1774.
+Df Residuals:                                   4183   BIC:                             1882.
+Df Model:                                         16                                         
+Covariance Type:                             cluster                                         
+==========================================================================================================================================
+                                                                             coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------------------------------------------------------------------
+Intercept                                                                  0.9446      0.059     15.894      0.000       0.828       1.061
+C(scenario)[T.negotiation]                                                 0.1164      0.055      2.125      0.034       0.009       0.224
+C(scenario)[T.public_goods]                                                0.1848      0.049      3.778      0.000       0.089       0.281
+C(context_condition)[T.life_story_and_bfi]                                 0.0404      0.052      0.779      0.436      -0.061       0.142
+C(context_condition)[T.life_story_only]                                    0.1140      0.046      2.473      0.013       0.024       0.204
+C(scenario)[T.negotiation]:C(context_condition)[T.life_story_and_bfi]     -0.0037      0.057     -0.064      0.949      -0.116       0.108
+C(scenario)[T.public_goods]:C(context_condition)[T.life_story_and_bfi]    -0.0061      0.054     -0.114      0.909      -0.111       0.099
+C(scenario)[T.negotiation]:C(context_condition)[T.life_story_only]      3.997e-15      0.052    7.7e-14      1.000      -0.102       0.102
+C(scenario)[T.public_goods]:C(context_condition)[T.life_story_only]       -0.0821      0.046     -1.792      0.073      -0.172       0.008
+trait_O                                                                   -0.0043      0.010     -0.414      0.679      -0.025       0.016
+trait_C                                                                    0.0453      0.012      3.698      0.000       0.021       0.069
+trait_E                                                                   -0.0251      0.010     -2.558      0.011      -0.044      -0.006
+trait_A                                                                    0.0479      0.008      5.972      0.000       0.032       0.064
+trait_N                                                                   -0.0057      0.007     -0.775      0.438      -0.020       0.009
+round                                                                      0.0309      0.010      3.138      0.002       0.012       0.050
+C(scenario)[T.negotiation]:round                                          -0.0392      0.014     -2.726      0.006      -0.067      -0.011
+C(scenario)[T.public_goods]:round                                         -0.0221      0.010     -2.275      0.023      -0.041      -0.003
+==============================================================================
+Omnibus:                     3158.216   Durbin-Watson:                   1.933
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):            40506.527
+Skew:                          -3.679   Prob(JB):                         0.00
+Kurtosis:                      16.316   Cond. No.                         59.3
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (cluster)
+
+MODEL 3: Full Specification
+FORMULA: judged_strategic_constructiveness ~ (trait_O + trait_C + trait_E + trait_A + trait_N) * C(context_condition) + C(scenario) + C(context_condition) + round + C(scenario):round + C(scenario):C(context_condition)
+                                    OLS Regression Results                                   
+=============================================================================================
+Dep. Variable:     judged_strategic_constructiveness   R-squared:                       0.107
+Model:                                           OLS   Adj. R-squared:                  0.102
+Method:                                Least Squares   F-statistic:                     5.770
+Date:                               Mon, 23 Feb 2026   Prob (F-statistic):           1.41e-09
+Time:                                       19:31:47   Log-Likelihood:                -834.94
+No. Observations:                               4200   AIC:                             1724.
+Df Residuals:                                   4173   BIC:                             1895.
+Df Model:                                         26                                         
+Covariance Type:                             cluster                                         
+==========================================================================================================================================
+                                                                             coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------------------------------------------------------------------
+Intercept                                                                  0.9389      0.078     11.994      0.000       0.785       1.092
+C(context_condition)[T.life_story_and_bfi]                                 0.0202      0.098      0.206      0.837      -0.172       0.212
+C(context_condition)[T.life_story_only]                                    0.1514      0.074      2.049      0.040       0.007       0.296
+C(scenario)[T.negotiation]                                                 0.1164      0.055      2.122      0.034       0.009       0.224
+C(scenario)[T.public_goods]                                                0.1848      0.049      3.773      0.000       0.089       0.281
+C(scenario)[T.negotiation]:C(context_condition)[T.life_story_and_bfi]     -0.0037      0.057     -0.064      0.949      -0.116       0.108
+C(scenario)[T.public_goods]:C(context_condition)[T.life_story_and_bfi]    -0.0061      0.054     -0.114      0.909      -0.112       0.099
+C(scenario)[T.negotiation]:C(context_condition)[T.life_story_only]      1.085e-15      0.052   2.09e-14      1.000      -0.102       0.102
+C(scenario)[T.public_goods]:C(context_condition)[T.life_story_only]       -0.0821      0.046     -1.790      0.073      -0.172       0.008
+trait_O                                                                   -0.0262      0.020     -1.322      0.186      -0.065       0.013
+trait_O:C(context_condition)[T.life_story_and_bfi]                         0.0422      0.028      1.494      0.135      -0.013       0.098
+trait_O:C(context_condition)[T.life_story_only]                            0.0235      0.022      1.078      0.281      -0.019       0.066
+trait_C                                                                    0.0790      0.021      3.793      0.000       0.038       0.120
+trait_C:C(context_condition)[T.life_story_and_bfi]                        -0.0413      0.030     -1.361      0.173      -0.101       0.018
+trait_C:C(context_condition)[T.life_story_only]                           -0.0601      0.024     -2.513      0.012      -0.107      -0.013
+trait_E                                                                   -0.0253      0.018     -1.436      0.151      -0.060       0.009
+trait_E:C(context_condition)[T.life_story_and_bfi]                        -0.0141      0.027     -0.523      0.601      -0.067       0.039
+trait_E:C(context_condition)[T.life_story_only]                            0.0146      0.020      0.738      0.460      -0.024       0.054
+trait_A                                                                    0.0762      0.013      5.687      0.000       0.050       0.102
+trait_A:C(context_condition)[T.life_story_and_bfi]                        -0.0244      0.020     -1.215      0.224      -0.064       0.015
+trait_A:C(context_condition)[T.life_story_only]                           -0.0605      0.014     -4.180      0.000      -0.089      -0.032
+trait_N                                                                    0.0135      0.013      1.016      0.309      -0.013       0.040
+trait_N:C(context_condition)[T.life_story_and_bfi]                        -0.0318      0.018     -1.725      0.085      -0.068       0.004
+trait_N:C(context_condition)[T.life_story_only]                           -0.0257      0.017     -1.504      0.132      -0.059       0.008
+round                                                                      0.0309      0.010      3.135      0.002       0.012       0.050
+C(scenario)[T.negotiation]:round                                          -0.0392      0.014     -2.723      0.006      -0.067      -0.011
+C(scenario)[T.public_goods]:round                                         -0.0221      0.010     -2.272      0.023      -0.041      -0.003
+==============================================================================
+Omnibus:                     3117.005   Durbin-Watson:                   1.943
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):            39589.237
+Skew:                          -3.612   Prob(JB):                         0.00
+Kurtosis:                      16.192   Cond. No.                         65.4
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (cluster)

@@ -1,0 +1,58 @@
+\begin{table}[!htbp] \centering
+  \caption{Public-Goods Action Share (Grouped by Common Dependent Variable)}
+\begin{tabular}{@{\extracolsep{5pt}}lccc}
+\\[-1.8ex]\hline
+\hline \\[-1.8ex]
+& \multicolumn{3}{c}{\textit{Dependent variable: action_share}} \
+\cr \cline{2-4}
+\\[-1.8ex] & (1) & (2) & (3) \\
+\hline \\[-1.8ex]
+ C(context_condition)[T.life_story_and_bfi] & 0.027$^{**}$ & 0.027$^{**}$ & 0.056$^{**}$ \\
+& (0.013) & (0.013) & (0.024) \\
+ C(context_condition)[T.life_story_only] & 0.019$^{*}$ & 0.019$^{*}$ & 0.040$^{}$ \\
+& (0.011) & (0.011) & (0.026) \\
+ Intercept & 0.634$^{***}$ & 0.630$^{***}$ & 0.613$^{***}$ \\
+& (0.009) & (0.013) & (0.016) \\
+ round & -0.002$^{**}$ & -0.002$^{**}$ & -0.002$^{**}$ \\
+& (0.001) & (0.001) & (0.001) \\
+ trait_A & 0.013$^{***}$ & 0.015$^{***}$ & 0.017$^{***}$ \\
+& (0.004) & (0.004) & (0.006) \\
+ trait_A:C(context_condition)[T.life_story_and_bfi] & & & 0.001$^{}$ \\
+& & & (0.008) \\
+ trait_A:C(context_condition)[T.life_story_only] & & & -0.008$^{}$ \\
+& & & (0.010) \\
+ trait_C & & 0.009$^{}$ & 0.017$^{**}$ \\
+& & (0.006) & (0.008) \\
+ trait_C:C(context_condition)[T.life_story_and_bfi] & & & -0.003$^{}$ \\
+& & & (0.011) \\
+ trait_C:C(context_condition)[T.life_story_only] & & & -0.023$^{}$ \\
+& & & (0.014) \\
+ trait_E & & 0.002$^{}$ & -0.000$^{}$ \\
+& & (0.004) & (0.004) \\
+ trait_E:C(context_condition)[T.life_story_and_bfi] & & & 0.010$^{}$ \\
+& & & (0.010) \\
+ trait_E:C(context_condition)[T.life_story_only] & & & -0.003$^{}$ \\
+& & & (0.006) \\
+ trait_N & & 0.004$^{}$ & -0.000$^{}$ \\
+& & (0.003) & (0.006) \\
+ trait_N:C(context_condition)[T.life_story_and_bfi] & & & 0.008$^{}$ \\
+& & & (0.008) \\
+ trait_N:C(context_condition)[T.life_story_only] & & & 0.003$^{}$ \\
+& & & (0.008) \\
+ trait_O & & -0.005$^{}$ & -0.006$^{}$ \\
+& & (0.004) & (0.005) \\
+ trait_O:C(context_condition)[T.life_story_and_bfi] & & & -0.008$^{}$ \\
+& & & (0.010) \\
+ trait_O:C(context_condition)[T.life_story_only] & & & 0.011$^{}$ \\
+& & & (0.009) \\
+\hline \\[-1.8ex]
+ Observations & 1800 & 1800 & 1800 \\
+ $R^2$ & 0.060 & 0.073 & 0.100 \\
+ Adjusted $R^2$ & 0.058 & 0.069 & 0.091 \\
+ Residual Std. Error & 0.080 (df=1795) & 0.079 (df=1791) & 0.078 (df=1781) \\
+ F Statistic & 6.771$^{***}$ (df=4; 1795) & 4.866$^{***}$ (df=8; 1791) & 8.016$^{***}$ (df=18; 1781) \\
+\hline
+\hline \\[-1.8ex]
+\textit{Note:} & \multicolumn{3}{r}{$^{*}$p$<$0.1; $^{**}$p$<$0.05; $^{***}$p$<$0.01} \\
+\end{tabular}
+\end{table}

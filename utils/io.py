@@ -22,11 +22,14 @@ def load_json(path: Path) -> dict:
 
 def load_jsonl(path: Path) -> list[dict]:
     rows: list[dict] = []
+    if not path.exists():
+        return rows
     for line in path.read_text().splitlines():
         rows.append(json.loads(line))
     return rows
 
 def write_jsonl(path: Path, rows: list[dict]) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w") as handle:
         for row in rows:
             handle.write(json.dumps(row) + "\n")

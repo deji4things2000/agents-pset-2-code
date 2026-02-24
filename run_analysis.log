@@ -2364,3 +2364,736 @@ litellm.exceptions.AuthenticationError: litellm.AuthenticationError: GeminiExcep
 [2026-02-22 17:55:48,989][root][INFO] - [17:55:48] Generating plots
 [2026-02-22 17:56:14,698][root][INFO] - [17:56:14] Generating tables
 [2026-02-22 17:56:30,921][root][INFO] - [17:56:30] Wrote analysis summary to /Users/user_1/Desktop/agents-pset-2-code/outputs/results/summary.json
+[2026-02-23 03:29:59,915][root][INFO] - [03:29:59] Loading simulation artifacts
+[2026-02-23 03:30:00,221][root][INFO] - [03:30:00] Building analysis dataframes
+[2026-02-23 03:30:00,312][root][INFO] - [03:30:00]   - Computing text embeddings for Semantic Clustering and Consensus
+[2026-02-23 03:30:01,718][sentence_transformers.SentenceTransformer][INFO] - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+[2026-02-23 03:30:03,055][sentence_transformers.SentenceTransformer][INFO] - Use pytorch device_name: cpu
+[2026-02-23 03:31:29,754][root][INFO] - [03:31:29]   - Archetype clustering selected 3 clusters (silhouette)
+[2026-02-23 03:31:41,484][root][INFO] - [03:31:41] Running LLM-as-judge labels
+[2026-02-23 05:56:32,121][root][INFO] - [05:56:32] Loading simulation artifacts
+[2026-02-23 05:56:32,629][root][INFO] - [05:56:32] Building analysis dataframes
+[2026-02-23 05:56:32,771][root][INFO] - [05:56:32]   - Computing text embeddings for Semantic Clustering and Consensus
+[2026-02-23 05:56:34,544][sentence_transformers.SentenceTransformer][INFO] - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+[2026-02-23 05:56:35,885][sentence_transformers.SentenceTransformer][INFO] - Use pytorch device_name: cpu
+[2026-02-23 05:58:44,191][root][INFO] - [05:58:44]   - Archetype clustering selected 3 clusters (silhouette)
+[2026-02-23 05:58:58,995][root][INFO] - [05:58:58] Running LLM-as-judge labels
+[2026-02-23 18:46:23,943][root][INFO] - [18:46:23] Loading simulation artifacts
+[2026-02-23 18:46:24,272][root][INFO] - [18:46:24] Building analysis dataframes
+[2026-02-23 18:46:24,370][root][INFO] - [18:46:24]   - Computing text embeddings for Semantic Clustering and Consensus
+[2026-02-23 18:46:25,863][sentence_transformers.SentenceTransformer][INFO] - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+[2026-02-23 18:46:27,351][sentence_transformers.SentenceTransformer][INFO] - Use pytorch device_name: cpu
+[2026-02-23 18:47:44,239][root][INFO] - [18:47:44]   - Archetype clustering selected 4 clusters (silhouette)
+[2026-02-23 18:47:56,145][root][INFO] - [18:47:56] Running LLM-as-judge labels
+[2026-02-23 18:47:56,185][root][INFO] - [18:47:56] Evaluating 4200 new actions with LLM Judge (found 0 in cache)
+[2026-02-23 18:48:35,340][root][WARNING] - LLM judge transient failure for public_goods/life_story_only g4 r4 s4 aPersona-056 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.07s
+[2026-02-23 18:48:57,056][root][WARNING] - LLM judge transient failure for public_goods/life_story_only g5 r5 s5 aPersona-038 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.27s
+[2026-02-23 18:49:00,133][root][WARNING] - LLM judge transient failure for public_goods/life_story_only g5 r4 s4 aPersona-093 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.25s
+[2026-02-23 18:49:15,375][root][WARNING] - LLM judge transient failure for public_goods/life_story_only g6 r6 s6 aPersona-031 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.94s
+[2026-02-23 18:50:23,985][root][WARNING] - LLM judge transient failure for public_goods/life_story_only g11 r5 s5 aPersona-037 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.14s
+[2026-02-23 18:50:26,778][root][WARNING] - LLM judge transient failure for public_goods/life_story_only g11 r1 s1 aPersona-040 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.21s
+[2026-02-23 18:51:21,209][root][WARNING] - LLM judge transient failure for public_goods/life_story_only g14 r5 s5 aPersona-003 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.10s
+[2026-02-23 18:51:50,656][root][WARNING] - LLM judge transient failure for public_goods/life_story_only g15 r5 s5 aPersona-059 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.00s
+[2026-02-23 18:53:09,708][root][WARNING] - LLM judge transient failure for public_goods/life_story_only g19 r3 s3 aPersona-054 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.26s
+[2026-02-23 18:53:34,547][root][WARNING] - LLM judge transient failure for public_goods/life_story_only g21 r6 s6 aPersona-089 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.89s
+[2026-02-23 18:53:48,961][root][WARNING] - LLM judge transient failure for public_goods/life_story_only g21 r6 s6 aPersona-030 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.05s
+[2026-02-23 18:54:00,819][root][WARNING] - LLM judge transient failure for public_goods/life_story_only g23 r2 s2 aPersona-012 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.11s
+[2026-02-23 18:54:41,882][root][WARNING] - LLM judge transient failure for public_goods/life_story_only g24 r5 s5 aPersona-029 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.25s
+[2026-02-23 18:54:52,680][root][WARNING] - LLM judge transient failure for public_goods/life_story_only g25 r2 s2 aPersona-095 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.94s
+[2026-02-23 18:55:03,861][root][WARNING] - LLM judge transient failure for negotiation/life_story_only g1 r2 s2 aPersona-010 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.98s
+[2026-02-23 18:55:26,254][root][WARNING] - LLM judge transient failure for negotiation/life_story_only g2 r4 s4 aPersona-066 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.16s
+[2026-02-23 18:55:47,948][root][WARNING] - LLM judge transient failure for negotiation/life_story_only g4 r3 s3 aPersona-057 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.04s
+[2026-02-23 18:56:04,011][root][WARNING] - LLM judge transient failure for negotiation/life_story_only g5 r4 s4 aPersona-038 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.08s
+[2026-02-23 18:58:27,372][root][WARNING] - LLM judge transient failure for negotiation/life_story_only g22 r3 s3 aPersona-098 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.87s
+[2026-02-23 18:59:19,554][root][WARNING] - LLM judge transient failure for collaboration/life_story_only g2 r4 s4 aPersona-066 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.10s
+[2026-02-23 18:59:56,497][root][WARNING] - LLM judge transient failure for collaboration/life_story_only g7 r3 s3 aPersona-027 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.94s
+[2026-02-23 19:00:07,837][root][WARNING] - LLM judge transient failure for collaboration/life_story_only g9 r2 s2 aPersona-075 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.08s
+[2026-02-23 19:01:16,687][root][WARNING] - LLM judge transient failure for collaboration/life_story_only g18 r1 s1 aPersona-091 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.81s
+[2026-02-23 19:01:41,042][root][WARNING] - LLM judge transient failure for collaboration/life_story_only g20 r3 s3 aPersona-026 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.07s
+[2026-02-23 19:01:54,783][root][WARNING] - LLM judge transient failure for collaboration/life_story_only g21 r4 s4 aPersona-030 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.19s
+[2026-02-23 19:02:01,798][root][WARNING] - LLM judge transient failure for collaboration/life_story_only g22 r3 s3 aPersona-005 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.18s
+[2026-02-23 19:02:05,592][root][WARNING] - LLM judge transient failure for collaboration/life_story_only g22 r3 s3 aPersona-005 (attempt 2/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.88s
+[2026-02-23 19:02:15,429][root][WARNING] - LLM judge transient failure for collaboration/life_story_only g22 r4 s4 aPersona-055 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.04s
+[2026-02-23 19:02:52,882][root][WARNING] - LLM judge transient failure for public_goods/bfi_only g2 r4 s4 aPersona-066 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.82s
+[2026-02-23 19:04:10,128][root][WARNING] - LLM judge transient failure for public_goods/bfi_only g10 r2 s2 aPersona-099 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.12s
+[2026-02-23 19:04:25,788][root][WARNING] - LLM judge transient failure for public_goods/bfi_only g11 r2 s2 aPersona-037 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.30s
+[2026-02-23 19:04:29,708][root][WARNING] - LLM judge transient failure for public_goods/bfi_only g11 r3 s3 aPersona-041 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.91s
+[2026-02-23 19:04:39,440][root][WARNING] - LLM judge transient failure for public_goods/bfi_only g12 r1 s1 aPersona-062 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.92s
+[2026-02-23 19:05:00,846][root][WARNING] - LLM judge transient failure for public_goods/bfi_only g13 r4 s4 aPersona-100 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.84s
+[2026-02-23 19:05:02,725][root][WARNING] - LLM judge transient failure for public_goods/bfi_only g13 r6 s6 aPersona-100 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.91s
+[2026-02-23 19:05:41,493][root][WARNING] - LLM judge transient failure for public_goods/bfi_only g17 r5 s5 aPersona-020 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.12s
+[2026-02-23 19:05:43,030][root][WARNING] - LLM judge transient failure for public_goods/bfi_only g17 r5 s5 aPersona-044 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.02s
+[2026-02-23 19:05:53,390][root][WARNING] - LLM judge transient failure for public_goods/bfi_only g18 r4 s4 aPersona-001 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.18s
+[2026-02-23 19:07:15,048][root][WARNING] - LLM judge transient failure for public_goods/bfi_only g23 r3 s3 aPersona-012 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.13s
+[2026-02-23 19:07:16,696][root][WARNING] - LLM judge transient failure for public_goods/bfi_only g25 r4 s4 aPersona-015 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.88s
+[2026-02-23 19:07:22,552][root][WARNING] - LLM judge transient failure for public_goods/bfi_only g25 r6 s6 aPersona-004 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.94s
+[2026-02-23 19:07:35,062][root][WARNING] - LLM judge transient failure for public_goods/bfi_only g25 r6 s6 aPersona-082 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.89s
+[2026-02-23 19:07:55,136][root][WARNING] - LLM judge transient failure for negotiation/bfi_only g4 r3 s3 aPersona-046 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.20s
+[2026-02-23 19:08:01,512][root][WARNING] - LLM judge transient failure for negotiation/bfi_only g5 r1 s1 aPersona-077 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.95s
+[2026-02-23 19:09:38,642][root][WARNING] - LLM judge transient failure for negotiation/bfi_only g11 r1 s1 aPersona-040 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.87s
+[2026-02-23 19:10:39,560][root][WARNING] - LLM judge transient failure for negotiation/bfi_only g19 r3 s3 aPersona-094 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.90s
+[2026-02-23 19:11:00,344][root][WARNING] - LLM judge transient failure for negotiation/bfi_only g20 r2 s2 aPersona-072 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.90s
+[2026-02-23 19:11:28,622][root][WARNING] - LLM judge transient failure for negotiation/bfi_only g24 r4 s4 aPersona-018 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.01s
+[2026-02-23 19:11:31,393][root][WARNING] - LLM judge transient failure for negotiation/bfi_only g25 r1 s1 aPersona-015 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.95s
+[2026-02-23 19:12:26,598][root][WARNING] - LLM judge transient failure for collaboration/bfi_only g5 r4 s4 aPersona-077 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.89s
+[2026-02-23 19:12:37,268][root][WARNING] - LLM judge transient failure for collaboration/bfi_only g6 r2 s2 aPersona-033 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.91s
+[2026-02-23 19:12:54,432][root][WARNING] - LLM judge transient failure for collaboration/bfi_only g8 r1 s1 aPersona-088 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.12s
+[2026-02-23 19:13:13,996][root][WARNING] - LLM judge transient failure for collaboration/bfi_only g10 r2 s2 aPersona-053 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.25s
+[2026-02-23 19:14:36,655][root][WARNING] - LLM judge transient failure for collaboration/bfi_only g18 r4 s4 aPersona-001 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.93s
+[2026-02-23 19:15:02,758][root][WARNING] - LLM judge transient failure for collaboration/bfi_only g19 r1 s1 aPersona-094 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.88s
+[2026-02-23 19:15:26,054][root][WARNING] - LLM judge transient failure for collaboration/bfi_only g21 r4 s4 aPersona-089 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.16s
+[2026-02-23 19:15:37,501][root][WARNING] - LLM judge transient failure for collaboration/bfi_only g23 r4 s4 aPersona-070 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.86s
+[2026-02-23 19:15:46,585][root][WARNING] - LLM judge transient failure for collaboration/bfi_only g24 r3 s3 aPersona-018 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.17s
+[2026-02-23 19:15:47,374][root][WARNING] - LLM judge transient failure for collaboration/bfi_only g24 r4 s4 aPersona-029 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.81s
+[2026-02-23 19:15:52,899][root][WARNING] - LLM judge transient failure for collaboration/bfi_only g25 r2 s2 aPersona-004 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.84s
+[2026-02-23 19:17:03,826][root][WARNING] - LLM judge transient failure for public_goods/life_story_and_bfi g4 r2 s2 aPersona-073 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.00s
+[2026-02-23 19:17:51,238][root][WARNING] - LLM judge transient failure for public_goods/life_story_and_bfi g8 r6 s6 aPersona-088 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.00s
+[2026-02-23 19:17:53,923][root][WARNING] - LLM judge transient failure for public_goods/life_story_and_bfi g8 r6 s6 aPersona-088 (attempt 2/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 2.02s
+[2026-02-23 19:18:26,141][root][WARNING] - LLM judge transient failure for public_goods/life_story_and_bfi g10 r6 s6 aPersona-053 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.89s
+[2026-02-23 19:19:09,136][root][WARNING] - LLM judge transient failure for public_goods/life_story_and_bfi g13 r4 s4 aPersona-047 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.20s
+[2026-02-23 19:20:02,015][root][WARNING] - LLM judge transient failure for public_goods/life_story_and_bfi g16 r6 s6 aPersona-068 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.88s
+[2026-02-23 19:20:13,877][root][WARNING] - LLM judge transient failure for public_goods/life_story_and_bfi g18 r4 s4 aPersona-021 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.15s
+[2026-02-23 19:20:19,146][root][WARNING] - LLM judge transient failure for public_goods/life_story_and_bfi g18 r6 s6 aPersona-091 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.86s
+[2026-02-23 19:21:16,037][root][WARNING] - LLM judge transient failure for public_goods/life_story_and_bfi g21 r5 s5 aPersona-065 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.07s
+[2026-02-23 19:22:05,535][root][WARNING] - LLM judge transient failure for public_goods/life_story_and_bfi g23 r6 s6 aPersona-012 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.03s
+[2026-02-23 19:24:06,746][root][WARNING] - LLM judge transient failure for negotiation/life_story_and_bfi g14 r1 s1 aPersona-039 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 0.94s
+[2026-02-23 19:25:53,318][root][WARNING] - LLM judge transient failure for negotiation/life_story_and_bfi g22 r2 s2 aPersona-098 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.11s
+[2026-02-23 19:25:59,345][root][WARNING] - LLM judge transient failure for negotiation/life_story_and_bfi g22 r4 s4 aPersona-055 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.05s
+[2026-02-23 19:27:22,962][root][WARNING] - LLM judge transient failure for collaboration/life_story_and_bfi g4 r4 s4 aPersona-046 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.29s
+[2026-02-23 19:28:02,198][root][WARNING] - LLM judge transient failure for collaboration/life_story_and_bfi g9 r3 s3 aPersona-064 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.17s
+[2026-02-23 19:28:04,734][root][WARNING] - LLM judge transient failure for collaboration/life_story_and_bfi g8 r2 s2 aPersona-088 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.13s
+[2026-02-23 19:28:06,471][root][WARNING] - LLM judge transient failure for collaboration/life_story_and_bfi g8 r3 s3 aPersona-088 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.25s
+[2026-02-23 19:28:09,320][root][WARNING] - LLM judge transient failure for collaboration/life_story_and_bfi g8 r4 s4 aPersona-034 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.13s
+[2026-02-23 19:28:30,910][root][WARNING] - LLM judge transient failure for collaboration/life_story_and_bfi g11 r2 s2 aPersona-040 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.26s
+[2026-02-23 19:28:43,854][root][WARNING] - LLM judge transient failure for collaboration/life_story_and_bfi g12 r1 s1 aPersona-067 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.10s
+[2026-02-23 19:28:50,610][root][WARNING] - LLM judge transient failure for collaboration/life_story_and_bfi g12 r3 s3 aPersona-019 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.14s
+[2026-02-23 19:29:01,053][root][WARNING] - LLM judge transient failure for collaboration/life_story_and_bfi g13 r4 s4 aPersona-047 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.01s
+[2026-02-23 19:30:08,221][root][WARNING] - LLM judge transient failure for collaboration/life_story_and_bfi g20 r2 s2 aPersona-085 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.23s
+[2026-02-23 19:30:25,855][root][WARNING] - LLM judge transient failure for collaboration/life_story_and_bfi g20 r4 s4 aPersona-072 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.01s
+[2026-02-23 19:30:36,929][root][WARNING] - LLM judge transient failure for collaboration/life_story_and_bfi g21 r4 s4 aPersona-065 (attempt 1/7): litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+. Retrying in 1.29s
+[2026-02-23 19:31:44,749][root][INFO] - [19:31:44] Running regressions
+[2026-02-23 19:31:44,799][root][INFO] - [19:31:44]   - Fitting public_goods_action_share [model_1]
+[2026-02-23 19:31:44,865][root][INFO] - [19:31:44]   - Fitting public_goods_action_share [model_2]
+[2026-02-23 19:31:44,906][root][INFO] - [19:31:44]   - Fitting public_goods_action_share [model_3]
+[2026-02-23 19:31:45,053][root][INFO] - [19:31:45]   - Fitting negotiation_fairness [model_1]
+[2026-02-23 19:31:45,071][root][INFO] - [19:31:45]   - Fitting negotiation_fairness [model_2]
+[2026-02-23 19:31:45,107][root][INFO] - [19:31:45]   - Fitting negotiation_fairness [model_3]
+[2026-02-23 19:31:45,219][root][INFO] - [19:31:45]   - Fitting pooled_cooperation [model_1]
+[2026-02-23 19:31:45,265][root][INFO] - [19:31:45]   - Fitting pooled_cooperation [model_2]
+[2026-02-23 19:31:45,333][root][INFO] - [19:31:45]   - Fitting pooled_cooperation [model_3]
+[2026-02-23 19:31:45,470][root][INFO] - [19:31:45]   - Fitting pooled_reward [model_1]
+[2026-02-23 19:31:45,540][root][INFO] - [19:31:45]   - Fitting pooled_reward [model_2]
+[2026-02-23 19:31:45,615][root][INFO] - [19:31:45]   - Fitting pooled_reward [model_3]
+[2026-02-23 19:31:45,854][root][INFO] - [19:31:45]   - Fitting judged_fairness [model_1]
+[2026-02-23 19:31:45,965][root][INFO] - [19:31:45]   - Fitting judged_fairness [model_2]
+[2026-02-23 19:31:46,060][root][INFO] - [19:31:46]   - Fitting judged_fairness [model_3]
+[2026-02-23 19:31:46,287][root][INFO] - [19:31:46]   - Fitting judged_cooperative_intent [model_1]
+[2026-02-23 19:31:46,360][root][INFO] - [19:31:46]   - Fitting judged_cooperative_intent [model_2]
+[2026-02-23 19:31:46,467][root][INFO] - [19:31:46]   - Fitting judged_cooperative_intent [model_3]
+[2026-02-23 19:31:46,660][root][INFO] - [19:31:46]   - Fitting judged_strategic_constructiveness [model_1]
+[2026-02-23 19:31:46,744][root][INFO] - [19:31:46]   - Fitting judged_strategic_constructiveness [model_2]
+[2026-02-23 19:31:46,875][root][INFO] - [19:31:46]   - Fitting judged_strategic_constructiveness [model_3]
+[2026-02-23 19:31:47,100][root][INFO] - [19:31:47]   - Fitting judged_leadership [model_1]
+[2026-02-23 19:31:47,183][root][INFO] - [19:31:47]   - Fitting judged_leadership [model_2]
+[2026-02-23 19:31:47,309][root][INFO] - [19:31:47]   - Fitting judged_leadership [model_3]
+[2026-02-23 19:31:47,514][root][INFO] - [19:31:47]   - Fitting judged_toxicity [model_1]
+[2026-02-23 19:31:47,577][root][INFO] - [19:31:47]   - Fitting judged_toxicity [model_2]
+[2026-02-23 19:31:47,706][root][INFO] - [19:31:47]   - Fitting judged_toxicity [model_3]
+[2026-02-23 19:31:47,948][root][INFO] - [19:31:47] Generating plots
+[2026-02-23 19:32:31,820][root][INFO] - [19:32:31] Generating tables
+[2026-02-23 19:32:55,564][root][INFO] - [19:32:55] Wrote analysis summary to /Users/user_1/Desktop/agents-pset-2-code/outputs/norms_intervention_20260223_173411/summary.json

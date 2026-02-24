@@ -1,6 +1,5 @@
 import asyncio
 from collections.abc import Awaitable, Callable, Iterable
-from tqdm.asyncio import tqdm_asyncio
 from typing import TypeVar
 
 
@@ -8,9 +7,21 @@ T = TypeVar("T")
 R = TypeVar("R")
 
 
+async def _gather_with_cleanup(coros: list[Awaitable[R]]) -> list[R]:
+    tasks = [asyncio.create_task(coro) for coro in coros]
+    try:
+        return list(await asyncio.gather(*tasks))
+    except Exception:
+        for task in tasks:
+            if not task.done():
+                task.cancel()
+        await asyncio.gather(*tasks, return_exceptions=True)
+        raise
+
+
 async def gather_limited(tasks: list[Awaitable[R]], max_concurrency: int | None = None) -> list[R]:
     if max_concurrency is None or max_concurrency <= 0:
-        return list(await tqdm_asyncio.gather(*tasks, leave=False))
+        return await _gather_with_cleanup(tasks)
 
     semaphore = asyncio.Semaphore(max_concurrency)
 
@@ -19,7 +30,7 @@ async def gather_limited(tasks: list[Awaitable[R]], max_concurrency: int | None 
             return await task
 
     wrapped = [run_one(task) for task in tasks]
-    return list(await tqdm_asyncio.gather(*wrapped, leave=False))
+    return await _gather_with_cleanup(wrapped)
 
 
 async def to_thread_map(
@@ -37,4 +48,4 @@ async def to_thread_map(
             return await asyncio.to_thread(func, item)
 
     tasks = [run_item(item) for item in item_list]
-    return list(await tqdm_asyncio.gather(*tasks, leave=False))
+    return await _gather_with_cleanup(tasks)

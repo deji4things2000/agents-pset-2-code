@@ -1,0 +1,134 @@
+MODEL 1: Agreeableness Only
+FORMULA: judged_toxicity ~ trait_A + C(scenario) + C(context_condition) + round + C(scenario):round + C(scenario):C(context_condition)
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:        judged_toxicity   R-squared:                       0.040
+Model:                            OLS   Adj. R-squared:                  0.037
+Method:                 Least Squares   F-statistic:                     2.305
+Date:                Mon, 23 Feb 2026   Prob (F-statistic):             0.0350
+Time:                        19:31:47   Log-Likelihood:                 3034.5
+No. Observations:                4200   AIC:                            -6043.
+Df Residuals:                    4187   BIC:                            -5961.
+Df Model:                          12                                         
+Covariance Type:              cluster                                         
+==========================================================================================================================================
+                                                                             coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------------------------------------------------------------------
+Intercept                                                                 -0.0367      0.023     -1.616      0.106      -0.081       0.008
+C(scenario)[T.negotiation]                                                -0.0671      0.024     -2.782      0.005      -0.114      -0.020
+C(scenario)[T.public_goods]                                               -0.0671      0.024     -2.782      0.005      -0.114      -0.020
+C(context_condition)[T.life_story_and_bfi]                                 0.0030      0.032      0.095      0.925      -0.060       0.066
+C(context_condition)[T.life_story_only]                                   -0.0335      0.027     -1.256      0.209      -0.086       0.019
+C(scenario)[T.negotiation]:C(context_condition)[T.life_story_and_bfi]     -0.0030      0.033     -0.094      0.925      -0.067       0.061
+C(scenario)[T.public_goods]:C(context_condition)[T.life_story_and_bfi]    -0.0030      0.033     -0.094      0.925      -0.067       0.061
+C(scenario)[T.negotiation]:C(context_condition)[T.life_story_only]         0.0335      0.027      1.252      0.211      -0.019       0.086
+C(scenario)[T.public_goods]:C(context_condition)[T.life_story_only]        0.0335      0.027      1.252      0.211      -0.019       0.086
+trait_A                                                                   -0.0090      0.002     -3.771      0.000      -0.014      -0.004
+round                                                                     -0.0061      0.004     -1.445      0.148      -0.014       0.002
+C(scenario)[T.negotiation]:round                                           0.0061      0.004      1.445      0.148      -0.002       0.014
+C(scenario)[T.public_goods]:round                                          0.0061      0.004      1.445      0.148      -0.002       0.014
+==============================================================================
+Omnibus:                     6246.161   Durbin-Watson:                   1.911
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):          1468749.520
+Skew:                           9.366   Prob(JB):                         0.00
+Kurtosis:                      92.677   Cond. No.                         53.2
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (cluster)
+
+MODEL 2: BFI Only
+FORMULA: judged_toxicity ~ (trait_O + trait_C + trait_E + trait_A + trait_N) + C(scenario) + C(context_condition) + round + C(scenario):round + C(scenario):C(context_condition)
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:        judged_toxicity   R-squared:                       0.057
+Model:                            OLS   Adj. R-squared:                  0.053
+Method:                 Least Squares   F-statistic:                     1.541
+Date:                Mon, 23 Feb 2026   Prob (F-statistic):              0.135
+Time:                        19:31:47   Log-Likelihood:                 3072.2
+No. Observations:                4200   AIC:                            -6110.
+Df Residuals:                    4183   BIC:                            -6003.
+Df Model:                          16                                         
+Covariance Type:              cluster                                         
+==========================================================================================================================================
+                                                                             coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------------------------------------------------------------------
+Intercept                                                                 -0.0135      0.026     -0.517      0.605      -0.065       0.038
+C(scenario)[T.negotiation]                                                -0.0671      0.024     -2.780      0.005      -0.114      -0.020
+C(scenario)[T.public_goods]                                               -0.0671      0.024     -2.780      0.005      -0.114      -0.020
+C(context_condition)[T.life_story_and_bfi]                                 0.0030      0.032      0.096      0.923      -0.059       0.065
+C(context_condition)[T.life_story_only]                                   -0.0335      0.026     -1.270      0.204      -0.085       0.018
+C(scenario)[T.negotiation]:C(context_condition)[T.life_story_and_bfi]     -0.0030      0.033     -0.093      0.926      -0.067       0.061
+C(scenario)[T.public_goods]:C(context_condition)[T.life_story_and_bfi]    -0.0030      0.033     -0.093      0.926      -0.067       0.061
+C(scenario)[T.negotiation]:C(context_condition)[T.life_story_only]         0.0335      0.027      1.251      0.211      -0.019       0.086
+C(scenario)[T.public_goods]:C(context_condition)[T.life_story_only]        0.0335      0.027      1.251      0.211      -0.019       0.086
+trait_O                                                                    0.0077      0.005      1.564      0.118      -0.002       0.017
+trait_C                                                                   -0.0134      0.006     -2.410      0.016      -0.024      -0.003
+trait_E                                                                    0.0065      0.004      1.642      0.101      -0.001       0.014
+trait_A                                                                   -0.0122      0.003     -3.657      0.000      -0.019      -0.006
+trait_N                                                                    0.0023      0.003      0.794      0.427      -0.003       0.008
+round                                                                     -0.0061      0.004     -1.444      0.149      -0.014       0.002
+C(scenario)[T.negotiation]:round                                           0.0061      0.004      1.444      0.149      -0.002       0.014
+C(scenario)[T.public_goods]:round                                          0.0061      0.004      1.444      0.149      -0.002       0.014
+==============================================================================
+Omnibus:                     6153.999   Durbin-Watson:                   1.901
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):          1367940.292
+Skew:                           9.114   Prob(JB):                         0.00
+Kurtosis:                      89.513   Cond. No.                         59.3
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (cluster)
+
+MODEL 3: Full Specification
+FORMULA: judged_toxicity ~ (trait_O + trait_C + trait_E + trait_A + trait_N) * C(context_condition) + C(scenario) + C(context_condition) + round + C(scenario):round + C(scenario):C(context_condition)
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:        judged_toxicity   R-squared:                       0.073
+Model:                            OLS   Adj. R-squared:                  0.067
+Method:                 Least Squares   F-statistic:                     1.370
+Date:                Mon, 23 Feb 2026   Prob (F-statistic):              0.162
+Time:                        19:31:47   Log-Likelihood:                 3108.7
+No. Observations:                4200   AIC:                            -6163.
+Df Residuals:                    4173   BIC:                            -5992.
+Df Model:                          26                                         
+Covariance Type:              cluster                                         
+==========================================================================================================================================
+                                                                             coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------------------------------------------------------------------
+Intercept                                                                 -0.0331      0.031     -1.077      0.281      -0.093       0.027
+C(context_condition)[T.life_story_and_bfi]                                 0.0510      0.048      1.067      0.286      -0.043       0.145
+C(context_condition)[T.life_story_only]                                   -0.0228      0.035     -0.649      0.516      -0.092       0.046
+C(scenario)[T.negotiation]                                                -0.0671      0.024     -2.777      0.005      -0.114      -0.020
+C(scenario)[T.public_goods]                                               -0.0671      0.024     -2.777      0.005      -0.114      -0.020
+C(scenario)[T.negotiation]:C(context_condition)[T.life_story_and_bfi]     -0.0030      0.033     -0.093      0.926      -0.067       0.061
+C(scenario)[T.public_goods]:C(context_condition)[T.life_story_and_bfi]    -0.0030      0.033     -0.093      0.926      -0.067       0.061
+C(scenario)[T.negotiation]:C(context_condition)[T.life_story_only]         0.0335      0.027      1.249      0.211      -0.019       0.086
+C(scenario)[T.public_goods]:C(context_condition)[T.life_story_only]        0.0335      0.027      1.249      0.211      -0.019       0.086
+trait_O                                                                    0.0183      0.008      2.209      0.027       0.002       0.034
+trait_O:C(context_condition)[T.life_story_and_bfi]                        -0.0182      0.012     -1.476      0.140      -0.042       0.006
+trait_O:C(context_condition)[T.life_story_only]                           -0.0134      0.009     -1.560      0.119      -0.030       0.003
+trait_C                                                                   -0.0200      0.013     -1.585      0.113      -0.045       0.005
+trait_C:C(context_condition)[T.life_story_and_bfi]                         0.0009      0.015      0.057      0.955      -0.029       0.031
+trait_C:C(context_condition)[T.life_story_only]                            0.0189      0.013      1.433      0.152      -0.007       0.045
+trait_E                                                                   -0.0043      0.003     -1.715      0.086      -0.009       0.001
+trait_E:C(context_condition)[T.life_story_and_bfi]                         0.0183      0.008      2.316      0.021       0.003       0.034
+trait_E:C(context_condition)[T.life_story_only]                            0.0141      0.008      1.774      0.076      -0.001       0.030
+trait_A                                                                   -0.0158      0.006     -2.472      0.013      -0.028      -0.003
+trait_A:C(context_condition)[T.life_story_and_bfi]                         0.0017      0.008      0.211      0.833      -0.014       0.017
+trait_A:C(context_condition)[T.life_story_only]                            0.0093      0.007      1.268      0.205      -0.005       0.024
+trait_N                                                                   -0.0072      0.005     -1.541      0.123      -0.016       0.002
+trait_N:C(context_condition)[T.life_story_and_bfi]                         0.0188      0.007      2.639      0.008       0.005       0.033
+trait_N:C(context_condition)[T.life_story_only]                            0.0095      0.006      1.498      0.134      -0.003       0.022
+round                                                                     -0.0061      0.004     -1.443      0.149      -0.014       0.002
+C(scenario)[T.negotiation]:round                                           0.0061      0.004      1.443      0.149      -0.002       0.014
+C(scenario)[T.public_goods]:round                                          0.0061      0.004      1.443      0.149      -0.002       0.014
+==============================================================================
+Omnibus:                     6070.055   Durbin-Watson:                   1.902
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):          1285344.846
+Skew:                           8.888   Prob(JB):                         0.00
+Kurtosis:                      86.838   Cond. No.                         65.4
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (cluster)

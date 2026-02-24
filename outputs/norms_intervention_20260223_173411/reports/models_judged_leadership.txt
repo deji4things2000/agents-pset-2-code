@@ -1,0 +1,134 @@
+MODEL 1: Agreeableness Only
+FORMULA: judged_leadership ~ trait_A + C(scenario) + C(context_condition) + round + C(scenario):round + C(scenario):C(context_condition)
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:      judged_leadership   R-squared:                       0.466
+Model:                            OLS   Adj. R-squared:                  0.464
+Method:                 Least Squares   F-statistic:                     366.9
+Date:                Mon, 23 Feb 2026   Prob (F-statistic):           9.31e-61
+Time:                        19:31:47   Log-Likelihood:                -2964.7
+No. Observations:                4200   AIC:                             5955.
+Df Residuals:                    4187   BIC:                             6038.
+Df Model:                          12                                         
+Covariance Type:              cluster                                         
+==========================================================================================================================================
+                                                                             coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------------------------------------------------------------------
+Intercept                                                                  1.2282      0.031     40.204      0.000       1.168       1.288
+C(scenario)[T.negotiation]                                                -1.4349      0.053    -26.997      0.000      -1.539      -1.331
+C(scenario)[T.public_goods]                                               -0.8868      0.054    -16.272      0.000      -0.994      -0.780
+C(context_condition)[T.life_story_and_bfi]                                -0.0719      0.040     -1.807      0.071      -0.150       0.006
+C(context_condition)[T.life_story_only]                                   -0.0308      0.044     -0.705      0.481      -0.116       0.055
+C(scenario)[T.negotiation]:C(context_condition)[T.life_story_and_bfi]      0.0993      0.061      1.627      0.104      -0.020       0.219
+C(scenario)[T.public_goods]:C(context_condition)[T.life_story_and_bfi]     0.1564      0.061      2.571      0.010       0.037       0.276
+C(scenario)[T.negotiation]:C(context_condition)[T.life_story_only]         0.0890      0.055      1.610      0.107      -0.019       0.197
+C(scenario)[T.public_goods]:C(context_condition)[T.life_story_only]        0.1107      0.070      1.592      0.111      -0.026       0.247
+trait_A                                                                    0.0459      0.013      3.663      0.000       0.021       0.070
+round                                                                     -0.0347      0.009     -3.914      0.000      -0.052      -0.017
+C(scenario)[T.negotiation]:round                                           0.1548      0.017      8.915      0.000       0.121       0.189
+C(scenario)[T.public_goods]:round                                         -0.0374      0.011     -3.339      0.001      -0.059      -0.015
+==============================================================================
+Omnibus:                      403.237   Durbin-Watson:                   1.898
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              604.263
+Skew:                           0.729   Prob(JB):                    6.11e-132
+Kurtosis:                       4.151   Cond. No.                         53.2
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (cluster)
+
+MODEL 2: BFI Only
+FORMULA: judged_leadership ~ (trait_O + trait_C + trait_E + trait_A + trait_N) + C(scenario) + C(context_condition) + round + C(scenario):round + C(scenario):C(context_condition)
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:      judged_leadership   R-squared:                       0.474
+Model:                            OLS   Adj. R-squared:                  0.472
+Method:                 Least Squares   F-statistic:                     352.3
+Date:                Mon, 23 Feb 2026   Prob (F-statistic):           5.10e-63
+Time:                        19:31:47   Log-Likelihood:                -2930.7
+No. Observations:                4200   AIC:                             5895.
+Df Residuals:                    4183   BIC:                             6003.
+Df Model:                          16                                         
+Covariance Type:              cluster                                         
+==========================================================================================================================================
+                                                                             coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------------------------------------------------------------------
+Intercept                                                                  1.1480      0.047     24.670      0.000       1.057       1.239
+C(scenario)[T.negotiation]                                                -1.4349      0.053    -26.984      0.000      -1.539      -1.331
+C(scenario)[T.public_goods]                                               -0.8868      0.055    -16.264      0.000      -0.994      -0.780
+C(context_condition)[T.life_story_and_bfi]                                -0.0719      0.038     -1.911      0.056      -0.146       0.002
+C(context_condition)[T.life_story_only]                                   -0.0308      0.042     -0.732      0.464      -0.113       0.052
+C(scenario)[T.negotiation]:C(context_condition)[T.life_story_and_bfi]      0.0993      0.061      1.627      0.104      -0.020       0.219
+C(scenario)[T.public_goods]:C(context_condition)[T.life_story_and_bfi]     0.1564      0.061      2.570      0.010       0.037       0.276
+C(scenario)[T.negotiation]:C(context_condition)[T.life_story_only]         0.0890      0.055      1.609      0.108      -0.019       0.197
+C(scenario)[T.public_goods]:C(context_condition)[T.life_story_only]        0.1107      0.070      1.591      0.112      -0.026       0.247
+trait_O                                                                    0.0061      0.019      0.329      0.742      -0.030       0.043
+trait_C                                                                    0.0706      0.017      4.080      0.000       0.037       0.105
+trait_E                                                                    0.0297      0.014      2.064      0.039       0.001       0.058
+trait_A                                                                    0.0414      0.012      3.335      0.001       0.017       0.066
+trait_N                                                                   -0.0032      0.013     -0.254      0.800      -0.028       0.022
+round                                                                     -0.0347      0.009     -3.912      0.000      -0.052      -0.017
+C(scenario)[T.negotiation]:round                                           0.1548      0.017      8.910      0.000       0.121       0.189
+C(scenario)[T.public_goods]:round                                         -0.0374      0.011     -3.338      0.001      -0.059      -0.015
+==============================================================================
+Omnibus:                      419.918   Durbin-Watson:                   1.895
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              608.795
+Skew:                           0.770   Prob(JB):                    6.34e-133
+Kurtosis:                       4.053   Cond. No.                         59.3
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (cluster)
+
+MODEL 3: Full Specification
+FORMULA: judged_leadership ~ (trait_O + trait_C + trait_E + trait_A + trait_N) * C(context_condition) + C(scenario) + C(context_condition) + round + C(scenario):round + C(scenario):C(context_condition)
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:      judged_leadership   R-squared:                       0.481
+Model:                            OLS   Adj. R-squared:                  0.478
+Method:                 Least Squares   F-statistic:                     464.1
+Date:                Mon, 23 Feb 2026   Prob (F-statistic):           9.49e-72
+Time:                        19:31:47   Log-Likelihood:                -2903.9
+No. Observations:                4200   AIC:                             5862.
+Df Residuals:                    4173   BIC:                             6033.
+Df Model:                          26                                         
+Covariance Type:              cluster                                         
+==========================================================================================================================================
+                                                                             coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------------------------------------------------------------------
+Intercept                                                                  1.2031      0.049     24.344      0.000       1.106       1.300
+C(context_condition)[T.life_story_and_bfi]                                -0.1663      0.072     -2.302      0.021      -0.308      -0.025
+C(context_condition)[T.life_story_only]                                   -0.1018      0.098     -1.038      0.299      -0.294       0.091
+C(scenario)[T.negotiation]                                                -1.4349      0.053    -26.952      0.000      -1.539      -1.331
+C(scenario)[T.public_goods]                                               -0.8868      0.055    -16.245      0.000      -0.994      -0.780
+C(scenario)[T.negotiation]:C(context_condition)[T.life_story_and_bfi]      0.0993      0.061      1.625      0.104      -0.020       0.219
+C(scenario)[T.public_goods]:C(context_condition)[T.life_story_and_bfi]     0.1564      0.061      2.567      0.010       0.037       0.276
+C(scenario)[T.negotiation]:C(context_condition)[T.life_story_only]         0.0890      0.055      1.607      0.108      -0.020       0.198
+C(scenario)[T.public_goods]:C(context_condition)[T.life_story_only]        0.1107      0.070      1.589      0.112      -0.026       0.247
+trait_O                                                                   -0.0639      0.021     -3.074      0.002      -0.105      -0.023
+trait_O:C(context_condition)[T.life_story_and_bfi]                         0.1068      0.032      3.312      0.001       0.044       0.170
+trait_O:C(context_condition)[T.life_story_only]                            0.1034      0.036      2.844      0.004       0.032       0.175
+trait_C                                                                    0.0644      0.019      3.378      0.001       0.027       0.102
+trait_C:C(context_condition)[T.life_story_and_bfi]                         0.0471      0.032      1.462      0.144      -0.016       0.110
+trait_C:C(context_condition)[T.life_story_only]                           -0.0285      0.039     -0.722      0.470      -0.106       0.049
+trait_E                                                                    0.0247      0.020      1.213      0.225      -0.015       0.065
+trait_E:C(context_condition)[T.life_story_and_bfi]                         0.0430      0.035      1.237      0.216      -0.025       0.111
+trait_E:C(context_condition)[T.life_story_only]                           -0.0279      0.026     -1.077      0.282      -0.079       0.023
+trait_A                                                                    0.0578      0.018      3.131      0.002       0.022       0.094
+trait_A:C(context_condition)[T.life_story_and_bfi]                        -0.0190      0.026     -0.735      0.462      -0.070       0.032
+trait_A:C(context_condition)[T.life_story_only]                           -0.0302      0.030     -1.011      0.312      -0.089       0.028
+trait_N                                                                   -0.0134      0.016     -0.815      0.415      -0.045       0.019
+trait_N:C(context_condition)[T.life_story_and_bfi]                         0.0125      0.029      0.435      0.664      -0.044       0.069
+trait_N:C(context_condition)[T.life_story_only]                            0.0179      0.028      0.636      0.525      -0.037       0.073
+round                                                                     -0.0347      0.009     -3.907      0.000      -0.052      -0.017
+C(scenario)[T.negotiation]:round                                           0.1548      0.017      8.900      0.000       0.121       0.189
+C(scenario)[T.public_goods]:round                                         -0.0374      0.011     -3.334      0.001      -0.059      -0.015
+==============================================================================
+Omnibus:                      418.439   Durbin-Watson:                   1.895
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              597.087
+Skew:                           0.776   Prob(JB):                    2.21e-130
+Kurtosis:                       4.001   Cond. No.                         65.4
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (cluster)

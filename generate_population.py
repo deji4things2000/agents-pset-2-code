@@ -17,6 +17,9 @@ from pydantic import create_model
 from utils.parallel import to_thread_map
 
 
+litellm.suppress_debug_info = True
+
+
 @hydra.main(version_base=None, config_path="conf", config_name="config")
 def main(cfg: DictConfig):
     base_dir = Path(get_original_cwd())
@@ -274,7 +277,10 @@ def call_completion(payload: dict, retries: int = 6, base_delay: float = 1.0, ma
     for attempt in range(retries):
         try:
             return litellm.completion(**payload)
-        except (litellm.exceptions.ServiceUnavailableError, litellm.exceptions.RateLimitError, litellm.exceptions.Timeout):
+        except (litellm.exceptions.ServiceUnavailableError, litellm.exceptions.RateLimitError, litellm.exceptions.Timeout) as exc:
+            error_text = str(exc).lower()
+            if "quota exceeded" in error_text or "limit: 0" in error_text or "per_day" in error_text:
+                raise
             if attempt == retries - 1:
                 raise
             delay = min(max_delay, base_delay * (2 ** attempt) + random.random())
